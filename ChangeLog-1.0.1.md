@@ -15,6 +15,7 @@
 - 新增 Step 支持内容居中对齐, #994
 - 修复 Upload 单独引入时提示 Progress 组件不存在, #1013
 - Layout 支持响应式布局
+- 新增 Dialog `show-close` 属性
 
 
 
@@ -35,3 +36,4 @@
 - Added `align-center` attribute for Step, #994
 - Fixed Upload missing Progress component, #1013
 - Layout now supports responsive layout
+- Added `show-close` for Dialog
