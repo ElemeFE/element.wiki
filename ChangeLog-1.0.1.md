@@ -1,4 +1,5 @@
 ### 1.0.1
+
 *2016-XX-XX*
 
 - 修复 Pagination 错误地多次触发 `current-change` 事件的问题
@@ -12,7 +13,10 @@
 - 修复 Form 重置日期报错, #937
 - 修复 Table 的 inline-template 在 vue-loader 9.9.0 渲染报错
 - 新增 Step 支持内容居中对齐, #994
-- 修复 Upload 单独引入时提示 progress 组件不存在, #1013
+- 修复 Upload 单独引入时提示 Progress 组件不存在, #1013
+- Layout 支持响应式布局
+
+
 
 ### 1.0.1
 
@@ -22,11 +26,12 @@
 - Fixed Switch style when nested in a Form, #967
 - Fixed Loading locks scroll of `body` in specific scenarios, #968
 - `span` of Col is no longer a required attribute, and its default value is `24` if omitted
-- Added add `disabled` and `editable` attribute for DatePicker, #976
+- Added `disabled` and `editable` attribute for DatePicker, #976
 - Fixed DatePicker readonly with native behavior, #976
 - Added `close` method for Message and Notification to manually close an instance
 - Added clear value feature for DatePicker, #759
-- Fixed Form reset date type, #937
+- Fixed Form reports an error when resetting a Date typed field, #937
 - Fixed Table render error using vue-loader 9.9.0
-- Added `align-center` prop for Step, #994
-- Fixed Upload missing progress component, #1013
+- Added `align-center` attribute for Step, #994
+- Fixed Upload missing Progress component, #1013
+- Layout now supports responsive layout
