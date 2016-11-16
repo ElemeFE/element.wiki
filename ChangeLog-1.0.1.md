@@ -11,6 +11,7 @@
 - 新增 Message 和 Notification 的 `close` 方法，用于手动关闭实例
 - 新增 DatePicker 清除功能，#759
 - 修复 Form 重置日期报错，#937
+- 修复 Tab 设置active-name不是首个tab时的样式问题，#1034
 - 修复 Table 的 inline-template 在 vue-loader 9.9.0 渲染报错
 - 新增 Step 支持内容居中对齐，#994
 - 修复 Upload 单独引入时提示 Progress 组件不存在，#1013
