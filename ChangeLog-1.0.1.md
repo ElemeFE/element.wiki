@@ -20,7 +20,7 @@
 - 修复 DatePicker 设置初始值后界面未更新 #1050
 - 修复 DatePicker 月份选择器直接切换年份并未更新年份数据 #1070
 - 新增 $loading 服务，用以调用 Loading
-
+- 新增 Popover 可手动控制显示隐藏，将 trigger 设置为 `manual`
 
 ### 1.0.1
 
@@ -44,3 +44,4 @@
 - Fixed DatePicker not refresh view with an initial value, #1050
 - Fixed DiatePicker not refresh year when switched in month picker, #1070
 - Added $loading service
+- Added `manual` trigger in Popover
