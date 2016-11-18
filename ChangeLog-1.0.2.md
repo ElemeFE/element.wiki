@@ -4,4 +4,4 @@
 - 新增 Alert 的 render-content 属性，#568
 - 新增 Button 的 focus 样式，#982
 - 修复 Switch 的 change 事件触发时机错误的问题，#1162
-
+- 修复 TimeSelect 开始时间设置 `00:00` 后会被禁用的问题, #676
