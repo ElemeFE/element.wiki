@@ -1,4 +1,6 @@
-- 修复 Chrome 下加载字体文件会有错误提示, #1322
-- 修复 Pagination 的动态 i18n 显示内容为空, #928
-- 修复 DatePicker 为 month 且设置了 disabledDate，切换年份时界面未更新, #1158
-- 修复 DatePicker readonly 时应该禁用清除按钮, #1238
+- 修复 Chrome 下加载字体文件会有错误提示，#1322
+- 修复 Pagination 的动态 i18n 显示内容为空，#928
+- 修复 DatePicker 为 month 且设置了 disabledDate，切换年份时界面未更新，#1158
+- 修复 DatePicker readonly 时应该禁用清除按钮，#1238
+- 修复 Slider 绑定值为 NaN 以及 `step` 小于 1 时无法正常工作的问题，#1239 #1282
+- 修复 Select 点击下拉箭头无法呼出下拉菜单的问题，#1220
