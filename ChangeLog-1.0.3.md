@@ -10,5 +10,6 @@
 - 修复 TableColumn 的某些属性无法动态设置的问题 #1314
 - 增加 Tree 的 filter-node-method 属性和 filter 方法. #1257
 - 增加 Tree 的 getCheckedKeys 和 setCheckedKeys 方法. #1254
-
+- 重构 Checkbox/Radio 支持嵌套 Group 绑定值, #1152 
+- 修复 Popper 在 keep-alive 下无法触发销毁, #1359
 
