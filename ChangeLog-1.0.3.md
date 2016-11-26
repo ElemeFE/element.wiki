@@ -12,4 +12,6 @@
 - 增加 Tree 的 getCheckedKeys 和 setCheckedKeys 方法. #1254
 - 重构 Checkbox/Radio 支持嵌套 Group 绑定值, #1152 
 - 修复 Popper 在 keep-alive 下无法触发销毁, #1359
+- 增加 Form 中深对象验证的支持, #1363
+- 增加 Autocomplete 里的 append 和 prepend API, #1369
 
