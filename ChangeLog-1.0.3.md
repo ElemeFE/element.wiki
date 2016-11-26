@@ -14,4 +14,5 @@
 - 修复 Popper 在 keep-alive 下无法触发销毁, #1359
 - 增加 Form 中深对象验证的支持, #1363
 - 增加 Autocomplete 里的 append 和 prepend API, #1369
+- 增加 Pagination pageSizes 属性的动态支持, #1372
 
