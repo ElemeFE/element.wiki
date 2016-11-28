@@ -17,6 +17,7 @@
 - 修复 DatePicker 选择年的 bug，#1385
 - 新增 Upload 默认已上传的文件列表 API，#1393
 - 增加 Checkbox `label` 属性绑定的多类型支持，#1400
+- 增加 Tree 的 `setChecked` 方法，#1422
 
 - Fixed `currentPage` of Pagination not working in some cases, #1336
 - Fixed `month` and `disabledDate` DatePicker's view not refreshing issue when switching year, #1158
@@ -37,3 +38,4 @@
 - Fixed DatePicker year switching bug, #1385
 - Added uploaded file list API for Upload, #1393
 - Added multi-type support for `label` attribute of Checkbox, #1400
+- Added `setChecked` method for Tree, #1422
