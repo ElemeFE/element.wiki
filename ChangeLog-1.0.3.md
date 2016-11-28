@@ -28,6 +28,7 @@
 - Added `filter-node-method` attribute and `filter` method for Tree, #1257
 - Added `getCheckedKeys` and `setCheckedKeys` methods for Tree, #1254
 - Added deep nesting support for Checkbox/Radio inside Checkbox/Radio Group, #1152
+- Fixed Popper not triggering destroy issue when keep-alive, #1359
 - Added object deep validation for Form, #1363
 - Added `append` and `prepend` for Autocomplete, #1369
 - Added dynamic `pageSizes` support for Pagination, #1372
