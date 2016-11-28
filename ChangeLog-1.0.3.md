@@ -15,4 +15,8 @@
 - 增加 Form 中深对象验证的支持, #1363
 - 增加 Autocomplete 里的 append 和 prepend API, #1369
 - 增加 Pagination pageSizes 属性的动态支持, #1372
-
+- 增加 Radio Button 自定义选中按钮样式的 API, #1380
+- 增加 Menu Group 支持 slot 来设置 title, #1382
+- 修复 Datepicker 选择年的样式, #1385
+- 新增 Upload 默认已上传的文件列表 API, #1393
+- 增加 Checkbox label 属性绑定的多类型支持, #1400
