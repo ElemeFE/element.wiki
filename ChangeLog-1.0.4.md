@@ -1,1 +1,2 @@
 - 增加 Input Number 控制按钮是否显示的支持，#1471
+- 修复 Checkbox Group、Radio Group 在异步赋值时出现的问题，#1511 #1514
