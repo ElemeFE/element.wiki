@@ -4,6 +4,7 @@
 - 修复 Slider 拖动释放后，滑块有几率产生一小段位移的问题，#1546
 - 修复 IE9 下 Steps 的样式问题，#1543
 - 新增 Upload 对所有文件类型生成 URL 的功能，#1530
+- 修复 TimeSelect 的样式，移除 flexbox, #1335
 
 - Fixed Select with async options and binding value displaying value instead of label, #1537
 - Fixed Select reports an error when initial binding value is an empty object, #1533
@@ -11,3 +12,4 @@
 - Fixed Slider sometimes drifting a small distance after releasing dragging, #1546
 - Fixed Steps style in IE9, #1543
 - Added Upload generating URL for all file types, #1530
+- Fixed TimeSelect style, remove flexbox. #1335
