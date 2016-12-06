@@ -12,4 +12,4 @@
 - Fixed Slider sometimes drifting a small distance after releasing dragging, #1546
 - Fixed Steps style in IE9, #1543
 - Added Upload generating URL for all file types, #1530
-- Fixed TimeSelect style, removed flexbox. #1335
+- Fixed TimeSelect style, removed flexbox, #1335
