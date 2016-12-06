@@ -5,3 +5,4 @@ ChangeLog:
 - [1.0.2](ChangeLog-1.0.2)
 - [1.0.3](ChangeLog-1.0.3)
 - [1.0.4](ChangeLog-1.0.4)
+- [1.0.5](ChangeLog-1.0.5)
