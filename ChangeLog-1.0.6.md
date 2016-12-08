@@ -1,1 +1,6 @@
 - 新增 Tabs 组件增加 disabled 状态
+- 新增 DatePicker 的 input 支持 size #1440
+- 修复 DatePicker 为 datetimerange 类型时并设置初始值，面板未显示正确的日期 #1129
+- 修复 DatePicker 切换年份时显示异常 #1607
+- 修复 DatePicker 点击 icon 应该触发 clickoutside, #1604
+- 修复 TimePicker 点击清空按钮后再次点击不会更新初始值 #1583
