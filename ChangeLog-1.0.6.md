@@ -7,6 +7,7 @@
 - 修复 Select 远程搜索且 value 为对象类型时的显示问题，#1593
 - 修复 Select 为 `disabled` 时，`clearable` 仍然可以工作的问题，#1619
 - 修复 自定义背景颜色的 Switch 在动态切换 `disabled` 时，背景颜色错误的问题，#1627
+- 修复 Table 的一些样式问题
 
 - Added `disabled` attribute for Tabs, #1620
 - Added `size` attribute for DatePicker input, #1440
@@ -17,3 +18,4 @@
 - Fixed remote filterable Select display error when its value is an object, #1593
 - Fixed Select's clear button still working bug when it's `disabled`, #1619
 - Fixed Switch's background color error when its `disabled` attribute is dynamically changed, #1627
+- Fixed some style bugs of Table
