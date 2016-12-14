@@ -1,2 +1,5 @@
-- DatePicker 修复有值的情况下 hover 清空按钮时会错误的显示弹框
-- DatePicker 修复设置默认值为 null 会显示 1970
+- 修复 DatePicker 在有值的情况下 hover 清空按钮时会错误地显示弹框
+- 修复 DatePicker 设置默认值为 null 会错误地显示时间值
+- 新增 Table 的 `row-contextmenu` 事件和 `max-height` 属性，#1663 #1674
+- 新增 MessageBox 的 `customClass` 属性，#1707
+- 新增 Message 和 Notification 的 `iconClass` 和 `customClass` 属性，#1671
