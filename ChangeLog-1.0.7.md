@@ -3,4 +3,4 @@
 - 新增 Table 的 `row-contextmenu` 事件和 `max-height` 属性，#1663 #1674
 - 新增 MessageBox 的 `customClass` 属性，#1707
 - 新增 Message 和 Notification 的 `iconClass` 和 `customClass` 属性，#1671
-- 新增 Table 支持 empty slot, #1737
+- 新增 Table 支持 empty slot，#1737
