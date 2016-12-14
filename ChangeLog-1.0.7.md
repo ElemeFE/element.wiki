@@ -4,3 +4,4 @@
 - 新增 MessageBox 的 `customClass` 属性，#1707
 - 新增 Message 和 Notification 的 `iconClass` 和 `customClass` 属性，#1671
 - 新增 Table 支持 empty slot，#1737
+- 改进 InputNumber change 事件增加 old value 的参数
