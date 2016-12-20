@@ -12,6 +12,7 @@
 - 新增 Checkbox 现在支持不绑定 value 也可以正常使用，#1818
 - 新增 Progress 的 `onProgress` 钩子函数，#1782
 - 修复 Tab 组件 active bar 在动态 label 下没有更新的问题，#1761
+- 新增 Table 的 `filter-change` 事件和 TableColumn 的 `column-key` 属性，#1876
 
 - Fixed nested Popup from event bubbling, #1677
 - Fixed the issue that datetimerange-typed DatePicker can not select time, #1758
@@ -27,3 +28,4 @@
 - Updated Checkbox so that it works without a binding value, #1818
 - Added `onProgress` hook for Progress, #1782
 - Fixed Tab not updating active bar with dynamic label, #1761
+- Added `filter-change` event for Table, and `column-key` property for TableColumn, #1876
