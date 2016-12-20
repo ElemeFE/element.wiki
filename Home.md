@@ -8,3 +8,4 @@ ChangeLog:
 - [1.0.5](ChangeLog-1.0.5)
 - [1.0.6](ChangeLog-1.0.6)
 - [1.0.7](ChangeLog-1.0.7)
+- [1.0.8](ChangeLog-1.0.8)
