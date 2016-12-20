@@ -13,6 +13,7 @@
 - 新增 Progress 的 `onProgress` 钩子函数，#1782
 - 修复 Tab 组件 active bar 在动态 label 下没有更新的问题，#1761
 - 新增 Table 的 `filter-change` 事件和 TableColumn 的 `column-key` 属性，#1876
+- 新增 Dropdown `hide-on-click` 属性, #1879
 
 - Fixed nested Popup from event bubbling, #1677
 - Fixed the issue that datetimerange-typed DatePicker can not select time, #1758
