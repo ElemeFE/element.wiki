@@ -1,2 +1,2 @@
-- Popup 修复叠加的 popup 应该阻止事件冒泡, #1677
-- DatePicker 修复 datetimerange 无法选择时间, fixed #1758
+- 修复 Popup 在叠加使用时阻止事件冒泡，#1677
+- 修复 DatePicker 类型为 datetimerange 时无法选择时间的问题，#1758
