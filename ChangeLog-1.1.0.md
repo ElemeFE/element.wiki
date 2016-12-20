@@ -2,6 +2,8 @@ Breaking Change：
 - Form 表单验证回调的参数，#1855
 - 最低兼容 Vue 2.1.6
 
-Features:
+Bug Fix:
+
+New Features:
 - 支持 SSR
 - Table 支持通过 [Scoped Slots](http://vuejs.org/v2/guide/components.html#Scoped-Slots) 传入模板，原来的 `inline-template` 同样兼容但是不推荐使用，未来可能会被移除
