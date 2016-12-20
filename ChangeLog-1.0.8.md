@@ -6,3 +6,9 @@
 - 新增 DatePicker、Select 和 Tooltip 的 `popper-class` 属性，#1806
 - 新增 Tree 的 `expand-on-click-node`、`current-node-key` 属性和 `current-change` 事件，#1805 #1807
 - 新增 Table `row-click` 事件的第三个参数 `column`，#1808
+- 修复 Checkbox 的在路由切换是因为 computed 属性被缓存导致的bug, #1860
+- 新增 Tab-panel `label-content` 渲染钩子方法中增加 tab 实例的参数, #1857
+- 新增 NavMenu 组件增加无限级子菜单（vertical模式）的支持, #1851
+- 新增 Checkbox 现在支持不绑定 value 也可以正常使用, #1818
+- 新增 Progress 新增 onProgress 钩子函数, #1782
+- 修复 Tab 组件 active bar 在动态 label 下没有更新的问题, #1761
