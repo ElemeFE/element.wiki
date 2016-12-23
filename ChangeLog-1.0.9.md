@@ -1,2 +1,3 @@
-- DatePicker 正确的触发 input 事件，只有当日期改变时才触发, #1834
-- Tree 在 Firefox 下会提示 event is undefined, #1945
+- 修复 DatePicker 正确的触发 input 事件，只有当日期改变时才触发, #1834
+- 修复 Tree 在 Firefox 下会提示 event is undefined, #1945
+- 新增 DatePicker change 事件，返回和输入框一致的值，也就是 format 后的值, #1841
