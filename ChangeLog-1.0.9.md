@@ -1,0 +1,2 @@
+- DatePicker 正确的触发 input 事件，只有当日期改变时才触发, #1834
+- Tree 在 Firefox 下会提示 event is undefined, #1945
