@@ -5,8 +5,21 @@
 - 修复单选的 Table 在数据移除时，高亮状态仍然存在的问题，#1890
 - 修复可搜索的 Select 在选项较多时的卡顿问题，#1933
 - 修复多选的 Select 在禁用状态下仍然能够手动删除选中项的问题，#2001
-- 修复 Col `xs` 分辨率下样式无效的问题, #2011
-- 新增 Tab 组件增加 `value` 属性并支持 `v-model` 用法, #2008
-- 修复 Input Number 在某些条件下 change 事件被触发多次的问题, #1999
-- 新增 DatePicker 新增 `clearable` api, #1994
-- 修复 Form 修复异步验证时某些条件下总是验证通过的问题, #1936
+- 修复 Col `xs` 分辨率下样式无效的问题，#2011
+- 新增 Tab 组件的 `value` 属性并支持 `v-model` 用法，#2008
+- 修复 Input Number 在某些条件下 change 事件被触发多次的问题，#1999
+- 新增 DatePicker 的 `clearable` 属性，#1994
+- 修复 Form 异步验证时某些条件下总是验证通过的问题，#1936
+
+- Fixed DatePicker incorrectly triggering input event, #1834
+- Fixed Tree reporting `event is undefined` error in Firefox, #1945
+- Added `change` event for DatePicker, whose parameter is the formatted value, #1841
+- Added `header-align` attribute for Table, #1424
+- Fixed single select Table's highlight style not removing when data is removed, #1890
+- Fixed filterable Select lagging issue with more options, #1933
+- Fixed multiple disabled Select not disabling removing selected options issue, #2001
+- Fixed Col style not working in `xs`, #2011
+- Added `value` attribute for Tab, #2008
+- Fixed InputNumber `change` event incorrectly firing multiple times in some conditions, #1999
+- Added `clearable` attribute for DatePicker, #1994
+- Fixed Form always passing validation in async mode, #1936
