@@ -1,6 +1,7 @@
 Breaking Change：
 - Form 表单验证回调的参数，#1855
 - 最低兼容 Vue 2.1.6
+- DatePicker 输入框样式改成 `display: block` 与 `el-input` 的默认样式一致
 
 New Features:
 - TimeSelect 支持设置 maxTime, #1826
