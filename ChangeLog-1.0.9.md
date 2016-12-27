@@ -1,3 +1,7 @@
-- 修复 DatePicker 正确的触发 input 事件，只有当日期改变时才触发, #1834
-- 修复 Tree 在 Firefox 下会提示 event is undefined, #1945
-- 新增 DatePicker change 事件，返回和输入框一致的值，也就是 format 后的值, #1841
+- 修复 DatePicker 不能正确触发 input 事件的问题，现在只有当日期改变时才触发，#1834
+- 修复 Tree 在 Firefox 下会提示 event is undefined 的问题，#1945
+- 新增 DatePicker 的 `change` 事件，返回和输入框一致的格式化后的值，#1841
+- 新增 Table 的 `header-align` 属性，#1424
+- 修复单选的 Table 在数据移除时，高亮状态仍然存在的问题，#1890
+- 修复可搜索的 Select 在选项较多时的卡顿问题，#1933
+- 修复多选的 Select 在禁用状态下仍然能够手动删除选中项的问题，#2001
