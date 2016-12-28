@@ -8,3 +8,4 @@ New Features:
 - 支持 SSR
 - Table 支持通过 [Scoped Slots](http://vuejs.org/v2/guide/components.html#Scoped-Slots) 传入模板，原来的 `inline-template` 同样兼容但是不推荐使用，未来可能会被移除
 - DatePicker 支持指定周起始日(first day of week)
+- Table 支持展开行功能(Expandable row)
