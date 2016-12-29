@@ -14,3 +14,21 @@
 - 最低兼容 Vue 2.1.6
 - Form 表单验证回调的参数，#1855
 - Alert 取消了 render-content 属性，现在自定义模板需要通过默认 slot 传入
+
+
+New features:
+- Two brand new components: Carousel and Collapse
+- SSR supported
+- Scrollbars' style inside components is upgraded
+- Table now supports custom templates via [scoped slots](http://vuejs.org/v2/guide/components.html#Scoped-Slots); the good old `inline-template` is still compatible, but it's no longer recommended and is likely to be removed in the future
+- Table now supports expandable rows
+- DatePicker now supports specifying the first day of week
+- TimeSelect now supports maxTime, #1826
+
+Fixes:
+
+
+Breaking changes:
+- Only compatible with Vue 2.1.6 and beyond
+- Form 表单验证回调的参数，#1855
+- Alert's render-content attribute is removed, and now you can pass your custom template via default slot
