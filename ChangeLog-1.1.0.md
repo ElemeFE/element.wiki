@@ -7,6 +7,7 @@
 - DatePicker 支持指定周起始日(first day of week)
 - TimeSelect 支持设置 maxTime
 - Autocomplete 新增 `popper-class`属性
+- Tab-Pane 新增 name 为 label 的具名 `slot`，用于实现自定义标签内容
 
 修复：
 - DatePicker 的 `change` 事件错误地触发多次的问题，#2070
