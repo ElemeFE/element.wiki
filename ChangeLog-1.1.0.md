@@ -10,16 +10,14 @@
 
 修复：
 - DatePicker 的 `change` 事件错误地触发多次的问题，#2070
-- 某些情况下表单中的 Select 下拉三角错位问题，#
-
 
 非兼容性更新：
 - 最低兼容 Vue 2.1.6
 - Form 表单验证回调的参数
 - Alert 取消了 render-content 属性，现在自定义模板需要通过默认 slot 传入
-- Input Select 盒模型从 `block` 修改为 `inline-block`
-- Tabs 盒模型从 `inline-block` 修改为 `block`, Tab-Pane 移除 `label-content` 属性
-- Autocomplete 下拉列表现在直接插入到 `<body>` 标签下而不是 `<el-autocomplete>` 下
+- Input 和 Select 盒模型从 `block` 修改为 `inline-block`
+- Tabs 盒模型从 `inline-block` 修改为 `block`，Tab-Pane 移除 `label-content` 属性
+- Autocomplete 下拉列表现在直接插入到 `<body>` 标签下，而不是 `<el-autocomplete>` 下
 
 New features:
 - Two brand new components: Carousel and Collapse
