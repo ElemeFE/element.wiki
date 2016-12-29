@@ -15,7 +15,7 @@
 
 非兼容性更新：
 - 最低兼容 Vue 2.1.6
-- Form 表单验证回调的参数变化
+- Form validateField() 方法回调的参数更新
 - Alert 取消了 render-content 属性，现在自定义模板需要通过默认 slot 传入
 - Input 和 Select 盒模型从 `block` 修改为 `inline-block`
 - Tabs 盒模型从 `inline-block` 修改为 `block`，Tab-Pane 移除 `label-content` 属性
