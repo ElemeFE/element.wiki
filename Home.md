@@ -11,3 +11,4 @@ ChangeLog:
 - [1.0.8](ChangeLog-1.0.8)
 - [1.0.9](ChangeLog-1.0.9)
 - [1.1.0](ChangeLog-1.1.0)
+- [1.1.1](ChangeLog-1.1.1)
