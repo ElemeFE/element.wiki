@@ -13,5 +13,4 @@
 非兼容性更新：
 - 最低兼容 Vue 2.1.6
 - Form 表单验证回调的参数，#1855
-- DatePicker 输入框样式改成 `display: block` 与 `el-input` 的默认样式一致
 - Alert 取消了 render-content 属性，现在自定义模板需要通过默认 slot 传入
