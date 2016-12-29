@@ -38,5 +38,8 @@ Fixes:
 
 Breaking changes:
 - Only compatible with Vue 2.1.6 and beyond
-- Form 表单验证回调的参数
+- Parameters of Form validateField() methods are updated
 - Alert's render-content attribute is removed, and now you can pass your custom template via default slot
+- The box models of Input and Select are updated from `block` to `inline-block`
+- The box model of Tabs is updated from `inline-block` to `block`, and Tab-Pane's `label-content` attribute is removed
+- The dropdown of Autocomplete now inserts directly to `<body>`, not `<el-autocomplete>` any more
