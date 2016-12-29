@@ -5,14 +5,16 @@
 - Table 支持通过 [Scoped Slots](http://vuejs.org/v2/guide/components.html#Scoped-Slots) 传入模板；原来的 `inline-template` 仍然兼容，但是不再推荐使用，未来可能会被移除
 - Table 支持展开行功能(Expandable rows)
 - DatePicker 支持指定周起始日(first day of week)
-- TimeSelect 支持设置 maxTime, #1826
+- TimeSelect 支持设置 maxTime
 
 修复：
+- DatePicker 的 `change` 事件错误地触发多次的问题，#2070
+- 某些情况下表单中的 Select 下拉三角错位问题，#
 
 
 非兼容性更新：
 - 最低兼容 Vue 2.1.6
-- Form 表单验证回调的参数，#1855
+- Form 表单验证回调的参数
 - Alert 取消了 render-content 属性，现在自定义模板需要通过默认 slot 传入
 
 
@@ -23,12 +25,13 @@ New features:
 - Table now supports custom templates via [scoped slots](http://vuejs.org/v2/guide/components.html#Scoped-Slots); the good old `inline-template` is still compatible, but it's no longer recommended and is likely to be removed in the future
 - Table now supports expandable rows
 - DatePicker now supports specifying the first day of week
-- TimeSelect now supports maxTime, #1826
+- TimeSelect now supports maxTime
 
 Fixes:
-
+- `change` event of DatePicker incorrectly triggering multiple times, #2070
+- In some cases the dropdown triangle of Select malpositioning when nested inside a form, #
 
 Breaking changes:
 - Only compatible with Vue 2.1.6 and beyond
-- Form 表单验证回调的参数，#1855
+- Form 表单验证回调的参数
 - Alert's render-content attribute is removed, and now you can pass your custom template via default slot
