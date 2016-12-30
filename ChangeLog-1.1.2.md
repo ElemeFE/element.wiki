@@ -2,3 +2,4 @@
 - 修正 Input Number 在手动输入越界值时，blur 触发时没有重置为原来的值的问题, #2098
 - 移除 Collapse 的 `title` scoped slot, 并新增 `title` named slot, #2100
 - 修复 TimePicker 范围选择无法使用的问题
+- 修复 Tabs 删除非当前激活的 tab 后没有主动激活下一个 tab 的问题, #2106
