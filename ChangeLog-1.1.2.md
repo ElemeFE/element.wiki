@@ -1,1 +1,3 @@
 - 修复 Vue 2.1.7 升级导致的 Table `sortable` 和 `fixed` 无法使用的问题
+- 修正 Input Number 在手动输入越界值时，blur 触发时没有重置为原来的值的问题, #2098
+- 移除 Collapse 的 title scoped slot, 并新增 title named slot, #2100
