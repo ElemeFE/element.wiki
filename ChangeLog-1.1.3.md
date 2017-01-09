@@ -2,3 +2,7 @@
 - 修复 DatePicker 选择下一年时，年份计算错误 #2152
 - 修复 Select allowCreate 的 bug
 - 新增 自定义 i18n 处理方法，方便和除了 `vue-i18n` 之外的插件使用 #2129
+- 新增 Input resize 属性, #2263（by @Kingwl）
+- 修复 Autocomplete 在 blur 事件触发时没有隐藏下拉列表的问题, #2247
+- 修复 Tabs 嵌套使用时的样式问题, #2212（by @Kingwl）
+- 修复 Tabs 默认激活非第一项时 tabBar 的显示位置不正确的问题，#2192
