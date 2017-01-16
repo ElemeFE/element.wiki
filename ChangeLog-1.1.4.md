@@ -1,4 +1,4 @@
-- 修复 Input Number change 事件在外部改变绑定值时也会触发的问题, #2329
+- 修复 Input Number 在主动改变绑定值时也会触发 change 事件的问题, #2329
 - 修复 Menu 在启用 router 模式后没有对 `$route` 变化进行响应的问题，#2391
 - 修复 Menu、Tree 在快速点击时出现展开状态错误的问题，#2354
 - 修复 Input Number 和 Checkbox Group 的 change 事件触发时机，现在主动改变绑定值时不触发该事件。
@@ -12,3 +12,6 @@
 - 修复 DatePicker 初始值为 null 显示 1970，#2388
 - 修复 Table 缺少 filteredValue 属性，#2348
 - 修复 Table 空数据时且存在滚动条时的样式，#2396
+
+### API Breaking
+- 1.1.3 新增的 `default-sort-prop` 和 `default-sort-order` 属性现在合并为一个对象类型属性
