@@ -1,1 +1,8 @@
 - 修复 Input Number change 事件在外部改变绑定值时也会触发的问题, #2329
+- 修复 Menu 在启用 router 模式后没有对 `$route` 变化进行响应的问题，#2391
+- 修复 Menu、Tree 在快速点击时出现展开状态错误的问题，#2354
+- 修复 Input Number 和 Checkbox Group 的 change 事件触发时机，现在主动改变绑定值时不触发该事件。
+- 新增 Input 增加点击图标后的钩子函数属性，#2414
+- 新增 Radio Group 的 `disabled` 属性，#2411
+- 新增 Tree 增加 `accordion` 属性，#2408
+- 新增 Form 增加 `show-message` 属性, #2356
