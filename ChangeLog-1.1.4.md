@@ -5,4 +5,10 @@
 - 新增 Input 增加点击图标后的钩子函数属性，#2414
 - 新增 Radio Group 的 `disabled` 属性，#2411
 - 新增 Tree 增加 `accordion` 属性，#2408
-- 新增 Form 增加 `show-message` 属性, #2356
+- 新增 Form 增加 `show-message` 属性，#2356
+- 新增 波兰语（@pipejesus）
+- 修复 Table 排序点击区域，调整默认排序的 API @njleonzhang #2309, #2405
+- 修复 DatePicker firstDayOfWeek 在范围类型中无法使用，#2353
+- 修复 DatePicker 初始值为 null 显示 1970，#2388
+- 修复 Table 缺少 filteredValue 属性，#2348
+- 修复 Table 空数据时且存在滚动条时的样式，#2396
