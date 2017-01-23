@@ -4,5 +4,14 @@
 - 修复被禁用的可搜索多选 Select 点击特定区域仍能打开下拉框的问题，#2540
 - 修复 Table 排序支持返回原始顺序，#2491
 - 新增 `reset.css` 在 `theme-default` 内，#2378
-- 发布单独组件包：table, date-picker, loading, upload, carousel
-- 新增 芬兰语（@groenroos）
+- 发布单独组件包：Table，DatePicker，Loading，Upload，Carousel
+- 新增芬兰语（@groenroos）
+
+- Fixed `customClass` of MessageBox affecting follow-up instances, #2472
+- Fixed style issue of Select after being activated when located in a non-default-activated tab pane inside Tabs, #2466
+- Fixed style missing issue for some components when imported on demand
+- Fixed disabled filterable multiple Select still showing dropdown when clicked on a certain area, #2540
+- Restored returning to original sorting in sortable Table columns, #2491
+- Added `reset.css` in `theme-default`, #2378
+- Published individual component packages: Table, DatePicker, Loading, Upload and Carousel
+- Add Finnish (@groenroos)
