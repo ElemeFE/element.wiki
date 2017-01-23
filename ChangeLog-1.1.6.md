@@ -2,3 +2,7 @@
 - 修复位于 Tabs 非默认激活页中的 Select 在激活后样式不正确的问题，#2466
 - 修复一些组件在单独引入时样式缺失的问题
 - 修复被禁用的可搜索多选 Select 点击特定区域仍能打开下拉框的问题，#2540
+- 修复 Table 排序支持返回原始顺序，#2491
+- 新增 `reset.css` 在 `theme-default` 内，#2378
+- 发布单独组件包：table, date-picker, loading, upload, carousel
+- 新增 芬兰语（@groenroos）
