@@ -16,3 +16,9 @@
 - 重构 Tooltip，不再生成额外的 HTML 标签，确保被 tooltip 包裹的组件的结构不变，#2459
 - Dialog 的遮罩层现在默认插入至 body 元素上，#2556
 - Tabs 现在内部不再维护 tab 实例，需要在外部通过相关事件去处理, #2567
+- Upload 升级
+  - 新增 `auto-upload` 属性，用以控制是否在选择图片后自动上传，默认为开启
+  - 新增 `on-change` 钩子函数在文件状态改变时会调用
+  - 新增 `list-type` 设置文件列表展示外观
+  - `default-file-list` 属性更名为 `file-list`, `show-upload-list` 属性更名为 `show-file-list`
+  - `thumbnail-mode` 属性被移除
