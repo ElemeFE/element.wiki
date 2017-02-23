@@ -1,4 +1,4 @@
-Welcome to the element wiki!
+Welcome to Element wiki!
 
 ChangeLog: 
 - [1.0.1](ChangeLog-1.0.1)
@@ -18,3 +18,4 @@ ChangeLog:
 - [1.1.5](ChangeLog-1.1.5)
 - [1.1.6](ChangeLog-1.1.6)
 - [1.2.0](ChangeLog-1.2.0)
+- [1.2.1](ChangeLog-1.2.1)
