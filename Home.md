@@ -23,3 +23,5 @@ ChangeLog:
  - [1.2.0](ChangeLog-1.2.0)
  - [1.2.1](ChangeLog-1.2.1)
  - [1.2.2](ChangeLog-1.2.2)
+ - [1.2.3](ChangeLog-1.2.3)
+ - [1.2.4](ChangeLog-1.2.4)
