@@ -1,1 +1,6 @@
--
+- 修复 Carousel 有时不响应数据动态更新的问题，#3159
+- 修复 Table 的 `cell-dblclick` 事件无法触发的问题，#3305
+- 修复禁用的 Cascader 不显示默认值的问题，#3297
+- 修复 Slider 在 `show-input` 时初始值不正确的问题，#3281
+- 修复 Tooltip 在服务端渲染时报错的问题，#3214
+- 修复 DatePicker 的 `range-separator` 属性有时无效的问题，#3378
