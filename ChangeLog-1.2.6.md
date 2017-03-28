@@ -2,7 +2,7 @@
 - 修复 TimePicker 日期计算错误，#3479
 - 修复 DatePicker 格式化 week 类型错误，#2774
 - 修复 DatePicker 周选择器默认值，#3058
-- 新增 DatePicker onPick 选项，#2921
 - 修复 Popover 销毁时未正确清除事件，#3555
+- 新增 DatePicker onPick 选项，#2921
 - 新增 Steps 可分别设置 step 的状态（status）和样式调整，#3722
-- 新增完整的按需引入组件的文档，#3302
+- 新增 完整的按需引入组件的文档，#3302
