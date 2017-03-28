@@ -13,5 +13,5 @@
 - 新增 完整的按需引入组件的文档，#3302
 
 - Fixed Switch compatible with SSR, #3752
-- Fixed TimePicker of the time is calculated incorrectly, #3479
-- Fixed DatePicker 
+- Fixed the time of TimePicker is calculated incorrectly, #3479
+- Fixed the week of DatePicker is formatted incorrectly, #2774
