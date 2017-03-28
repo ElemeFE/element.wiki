@@ -1,3 +1,4 @@
 - 修复 Switch 样式不兼容 vue ssr, #3752
 - 修复 TimePicker 日期计算错误, #3479
 - 修复 DatePicker 格式化 week 类型错误, #2774
+- 新增 Steps 可分别设置 step 的状态（status）, #3722
