@@ -14,10 +14,10 @@
 
 
 - Fixed Switch compatible with SSR, #3752
-- Fixed the time of TimePicker is calculated incorrectly, #3479
-- Fixed the week of DatePicker is formatted incorrectly, #2774
-- Fixed the week of DatePicker is initialized incorrectly, #3058
-- Fixed the events of Popover is destroyed incorrectly, #3555
+- Fixed the time of TimePicker calculating incorrectly, #3479
+- Fixed the week of DatePicker formatting incorrectly, #2774
+- Fixed the week of DatePicker initializing incorrectly, #3058
+- Fixed the events of Popover destroying incorrectly, #3555
 - Fixed InputNumber setIenterval, #3514 (by @pengchongfu)
 - Fixed RadioButton css files, #3276 
 - Fixed Slider jumping left, #3664
