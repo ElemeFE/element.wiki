@@ -12,9 +12,16 @@
 - 新增 Steps 可分别设置 step 的状态（status）和样式调整，#3722
 - 新增 完整的按需引入组件的文档，#3302
 
+
 - Fixed Switch compatible with SSR, #3752
 - Fixed the time of TimePicker is calculated incorrectly, #3479
 - Fixed the week of DatePicker is formatted incorrectly, #2774
 - Fixed the week of DatePicker is initialized incorrectly, #3058
 - Fixed the events of Popover is destroyed incorrectly, #3555
 - Fixed InputNumber setIenterval, #3514 (by @pengchongfu)
+- Fixed RadioButton css files, #3276 
+- Fixed Slider jumping left, #3664
+- Added `delete-tag` event for Select, #3663 (by @pengchongfu)
+- Added `onPick` option for DatePicker, #2921
+- Added `status` for Step, #3722
+- Added full example for on-demand, #3302
