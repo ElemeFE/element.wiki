@@ -29,3 +29,4 @@ ChangeLog:
   - [1.2.6](ChangeLog-1.2.6)
   - [1.2.7](ChangeLog-1.2.7)
   - [1.2.8](ChangeLog-1.2.8)
+  - [1.2.9](ChangeLog-1.2.9)
