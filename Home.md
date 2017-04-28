@@ -31,4 +31,4 @@ ChangeLog:
   - [1.2.8](ChangeLog-1.2.8)
   - [1.2.9](ChangeLog-1.2.9)
 - 1.3.0
-  - [1.3.0-beta.1](ChangeLog 1.3.0-beta.1)
+  - [1.3.0-beta.1](ChangeLog-1.3.0-beta.1)
