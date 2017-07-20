@@ -7,6 +7,8 @@
   - 新增 `open-delay` 属性，#5842（by @kaungmyatlwin）
 - Table
   - `formatter` 新增 `value` 参数，#5709（by @haledeng）
+- Tree
+  - 新增 `disabled` 选项, #5937
 
 修复：
 - DatePicker
@@ -36,6 +38,8 @@
   - 不可见元素绑定 Loading 时的样式错误，#5649（by @xiongzixiao）
 - Cascader
   - 输入框中的文字未垂直居中的问题，#5819（by @jianzhi92）
+- Tree
+  - 在 Lazy 模式下, `setCheckedKeys` 和 `setCheckedNodes` 的 bug, #5937
 
 ##
 
@@ -48,6 +52,8 @@ New features:
   - Added `open-delay` attribute, #5842 (by @kaungmyatlwin)
 - Table
   - A third parameter `value` is passed to `formatter`, #5709 (by @haledeng)
+- Tree
+  - Added `disabled` option, #5937
 
 Bug fixes:
 - DatePicker
