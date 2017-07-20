@@ -83,3 +83,5 @@ Bug fixes:
   - style problems when bound to invisible elements, #5649 (by @xiongzixiao)
 - Cascader
   - text in the input box not vertically aligned, #5819 (by @jianzhi92)
+- Tree
+  - `setCheckedKeys` and `setCheckedNodes` in lazy mode, #5937
