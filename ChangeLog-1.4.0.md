@@ -8,12 +8,15 @@
 - Table
   - `formatter` 新增 `value` 参数，#5709（by @haledeng）
 - Tree
-  - 新增 `disabled` 选项, #5937
+  - 新增 `disabled` 属性，#5937
+- Menu
+  - 新增 `collaspe` 属性，#5941
 
 修复：
 - DatePicker
   - 部分内部文案不受 i18n 控制的问题，#5485
   - 初始值为空时，选择时间后的返回值毫秒部分不为零的问题，#5663
+  - `disabledDate` 范围被扩大的问题，#4946（by @liyangworld）
 - Steps
   - 动态增减步骤后的样式错误，#5456（by @elfman）
 - Table
@@ -21,6 +24,7 @@
   - 部分浏览器不支持 `classList` 的问题，#5613（by @flynntsc）
 - Select
   - 单选时打开下拉框有时无法定位到已选中项的问题，#5564（by @wacky6）
+  - 多选时 Vue 2.4.x 报错的问题，#5897
 - Radio
   - RadioGroup 内只有一个 Radio 时的圆角丢失问题，#5646（by @YYvanYang）
 - Upload
@@ -39,7 +43,15 @@
 - Cascader
   - 输入框中的文字未垂直居中的问题，#5819（by @jianzhi92）
 - Tree
-  - 在 Lazy 模式下, `setCheckedKeys` 和 `setCheckedNodes` 的 bug, #5937
+  - 在 Lazy 模式下 `setCheckedKeys` 和 `setCheckedNodes` 方法的 bug，#5937
+- Form
+  - 未在 FormItem 上指定 `label` 时，label 的具名 slot 失效的问题，#5921
+- Tooltip
+  - Vue 2.4.x 下触发元素为自定义组件时不工作的问题，#5916
+
+非兼容性更新：
+- Select
+  - 值为对象类型时，需要提供一个 `value-key` 作为唯一性标识，#5897
 
 ##
 
@@ -53,12 +65,15 @@ New features:
 - Table
   - A third parameter `value` is passed to `formatter`, #5709 (by @haledeng)
 - Tree
-  - Added `disabled` option, #5937
+  - Added `disabled` attribute, #5937
+- Menu
+  - Added `collaspe` attribute, #5941
 
 Bug fixes:
 - DatePicker
   - i18n failure for some texts, #5485
   - returning a non-zero millisecond value when initial value is empty, #5663
+  - `disabledDate` affecting undesired date, #4946 (by @liyangworld)
 - Steps
   - style problems when a step is dynamically added or removed, #5456 (by @elfman)
 - Table
@@ -85,3 +100,11 @@ Bug fixes:
   - text in the input box not vertically aligned, #5819 (by @jianzhi92)
 - Tree
   - `setCheckedKeys` and `setCheckedNodes` in lazy mode, #5937
+- Form
+  - label named slot not working when `label` is not assigned on FormItem, #5921
+- Tooltip
+  - not working in Vue 2.4.x when the triggering element is a custom component, #5916
+
+Breaking change:
+- Select
+  - when value is an object, `value-key` is required as its unique identity key, #5897
