@@ -11,6 +11,8 @@
   - 新增 `disabled` 属性，#5937
 - Menu
   - 新增 `collaspe` 属性，#5941
+- Select
+  - 新增 `value-key` 属性，#5897
 
 修复：
 - DatePicker
@@ -68,6 +70,8 @@ New features:
   - Added `disabled` attribute, #5937
 - Menu
   - Added `collaspe` attribute, #5941
+- Select
+  - Added `value-key` attribute, #5897
 
 Bug fixes:
 - DatePicker
