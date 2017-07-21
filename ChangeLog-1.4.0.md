@@ -45,7 +45,8 @@
 - Cascader
   - 输入框中的文字未垂直居中的问题，#5819（by @jianzhi92）
 - Tree
-  - 在 Lazy 模式下 `setCheckedKeys` 和 `setCheckedNodes` 方法的 bug，#5937
+  - 在 lazy 模式下 `setCheckedKeys` 和 `setCheckedNodes` 方法的 bug，#5937
+  - 在 lazy 模式下勾选父级节点会一次性加载全部后代节点的问题，#5963
 - Form
   - 未在 FormItem 上指定 `label` 时，label 的具名 slot 失效的问题，#5921
 - Tooltip
@@ -104,6 +105,7 @@ Bug fixes:
   - text in the input box not vertically aligned, #5819 (by @jianzhi92)
 - Tree
   - `setCheckedKeys` and `setCheckedNodes` in lazy mode, #5937
+  - loading all descendent nodes when a parent node is checked in lazy mode, #5963
 - Form
   - label named slot not working when `label` is not assigned on FormItem, #5921
 - Tooltip
