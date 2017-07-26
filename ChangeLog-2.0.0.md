@@ -1,6 +1,10 @@
 新特性：
 - TimeSelect
   - 可以用 `Up`、`Down` 和 `Enter` 选中时间 #6023
+- TimePicker
+  - 可以用方向键和 `Enter` 选中时间 #6050
+- Datepicker
+  - type `datetimerange` 可以使用 `timeFormat` 格式化时间选择器 #6052
 - MessageBox
   - 新增 `closeOnHashChange` 属性 #6043
 - Dialog
@@ -10,6 +14,11 @@
 - DatePicker
   - 选择周数时，`v-model` 结果返回该周第二天 #6038
   - 在 `daterange` 类型中，第一次的输入会被清空 #6021
+- DateTimePicker
+  - 和 TimePicker 的相互影响 #6090
+  - 选择时间小时和秒可超出限制 #6076
+- TimePicker
+  - 失去焦点时正确改变 `v-model` 的值 #6023
 
 非兼容性更新：
 - Dialog
