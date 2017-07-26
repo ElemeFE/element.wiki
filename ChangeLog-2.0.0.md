@@ -14,3 +14,4 @@
 非兼容性更新：
 - Dialog
   - 移除 `size` 属性。现在 Dialog 的尺寸由 `width` 和 `fullscreen` 控制
+  - 移除通过 `v-model` 控制 Dialog 的显示和隐藏。
