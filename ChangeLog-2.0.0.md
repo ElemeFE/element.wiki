@@ -9,6 +9,8 @@
   - 新增 `closeOnHashChange` 属性 #6043
 - Dialog
   - 新增 `width`、`fullscreen`、`append-to-body` 属性，支持嵌套使用
+- ColorPicker
+  - 增加手动输入色值的支持
 
 修复：
 - DatePicker
@@ -21,6 +23,8 @@
   - 失去焦点时正确改变 `v-model` 的值 #6023
 - Dialog
   - 当含有下拉框时，下拉框的打开和关闭会造成文字虚晃的问题 #6088
+- Cascader
+  - 在 `expand-trigger` 为 `hover`，选择时快速移动会选到父级元素 #6189
 
 非兼容性更新：
 - Dialog
