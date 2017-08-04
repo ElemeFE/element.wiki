@@ -7,14 +7,19 @@
   - type `datetimerange` 可以使用 `timeFormat` 格式化时间选择器 #6052
 - MessageBox
   - 新增 `closeOnHashChange` 属性 #6043
-  - `message` 属性支持传入 HTML 字符串<sup>*</sup> #6043
+  - 新增 `dangerouslyUseHTMLString` 属性，使得 `message` 支持传入 HTML 字符串<sup>*</sup> #6043
 - Dialog
   - 新增 `width`、`fullscreen`、`append-to-body` 属性，支持嵌套使用
 - ColorPicker
   - 增加手动输入色值的支持
 - Message
-  - `message` 属性支持传入 HTML 字符串<sup>*</sup> #6207
   - 图标部分使用 icon 代替图片，从而支持通过 CSS 修改图标背景色 #6207
+  - 新增 `dangerouslyUseHTMLString` 属性，使得 `message` 属性支持传入 HTML 字符串<sup>*</sup> #6207
+- Notification
+  - 新增 `position` 属性，用来配置 Notification 出现的位置 #6231
+  - 新增 `dangerouslyUseHTMLString` 属性，使得 `message` 属性支持传入 HTML 字符串<sup>*</sup> #6231
+- Rate
+  - 新增 `show-score` 属性，控制是否在右侧显示当前分数，#6295
 
 修复：
 - DatePicker
@@ -30,7 +35,7 @@
 - Select
   - 提升性能，修复组件销毁时可能导致 Vue dev-tool 卡死的问题 #6151
 - Cascader
-  - 在 `expand-trigger` 为 `hover`，选择时快速移动会选到父级元素 #6189
+  - 当 `expand-trigger` 为 `hover` 时，点击选择条目后快速移动会再次选到父级元素的问题 #6189
 
 非兼容性更新：
 - Dialog
@@ -38,6 +43,9 @@
   - 移除通过 `v-model` 控制 Dialog 的显示和隐藏
 - Select
   - `change` 事件现在仅响应用户交互
+- Rate
+  - `text-template` 更名为 `score-template`
+  - `change` 事件现在仅响应用户交互
 
 ##
-<sup>*</sup> `message` 属性虽然支持传入 HTML 片段，但是在网站上动态渲染任意 HTML 是非常危险的，因为容易导致 [XSS 攻击](https://en.wikipedia.org/wiki/Cross-site_scripting)。请确保 `message` 的内容是可信的，**永远不要**将用户提交的内容赋值给 `message` 属性。
+<sup>*</sup> 在网站上动态渲染任意 HTML 是非常危险的，因为容易导致 [XSS 攻击](https://en.wikipedia.org/wiki/Cross-site_scripting)。因此请在 `dangerouslyUseHTMLString` 打开的情况下，确保 `message` 的内容是可信的，**永远不要**将用户提交的内容赋值给 `message` 属性。
