@@ -3,6 +3,9 @@
   - 可以用 `Up`、`Down` 和 `Enter` 选中时间 #6023
 - TimePicker
   - 可以用方向键和 `Enter` 选中时间 #6050
+- Tree
+  - 对于未曾展开过的节点，不进行渲染 #6257
+  - 新增 `check-descendants` 属性，设置 `lazy` 模式下勾选节点时，是否完全展开整个子树 #6235
 - Datepicker
   - type `datetimerange` 可以使用 `timeFormat` 格式化时间选择器 #6052
 - MessageBox
@@ -11,7 +14,7 @@
 - Dialog
   - 新增 `width`、`fullscreen`、`append-to-body` 属性，支持嵌套使用
 - ColorPicker
-  - 增加手动输入色值的支持
+  - 增加手动输入色值的支持 #6167
 - Message
   - 图标部分使用 icon 代替图片，从而支持通过 CSS 修改图标背景色 #6207
   - 新增 `dangerouslyUseHTMLString` 属性，使得 `message` 属性支持传入 HTML 字符串<sup>*</sup> #6207
