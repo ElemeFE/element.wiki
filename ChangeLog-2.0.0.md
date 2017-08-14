@@ -23,6 +23,8 @@
   - 新增 `dangerouslyUseHTMLString` 属性，使得 `message` 属性支持传入 HTML 字符串<sup>*</sup> #6231
 - Rate
   - 新增 `show-score` 属性，控制是否在右侧显示当前分数，#6295
+- Tabs
+  - 新增 `tab-position` 属性，控制选项面板内容显示的上、下、左、右四个方向，#6096
 
 修复：
 - DatePicker
@@ -47,6 +49,8 @@
 - Rate
   - `text-template` 更名为 `score-template`
   - `change` 事件现在仅响应用户交互
+- Dropdown
+  - `menu-align` 属性变更为 `placement`，增加更多方位属性。 #6241
 
 ##
 <sup>*</sup> 在网站上动态渲染任意 HTML 是非常危险的，因为容易导致 [XSS 攻击](https://en.wikipedia.org/wiki/Cross-site_scripting)。因此请在 `dangerouslyUseHTMLString` 打开的情况下，确保 `message` 的内容是可信的，**永远不要**将用户提交的内容赋值给 `message` 属性。
