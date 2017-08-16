@@ -13,6 +13,7 @@
   - 新增 `dangerouslyUseHTMLString` 属性，使得 `message` 支持传入 HTML 字符串<sup>*</sup> #6043
 - Dialog
   - 新增 `width`、`fullscreen`、`append-to-body` 属性，支持嵌套使用
+  - 新增 `focus-after-closed`、`focus-after-open`属性，支持无障碍访问 #6511
 - ColorPicker
   - 增加手动输入色值的支持 #6167
 - Message
