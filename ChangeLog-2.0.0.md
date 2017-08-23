@@ -1,10 +1,13 @@
 新特性：
+- Button
+  - 新增 `round` 属性 #6643
+  - `size` 属性现在可以赋值为 `medium` #6643
 - TimeSelect
-  - 可以用 `Up`、`Down` 和 `Enter` 选中时间 #6023
+  - 可以用 `Up`、`Down` 导航，用 `Enter` 选中时间 #6023
 - TimePicker
-  - 可以用方向键和 `Enter` 选中时间 #6050
+  - 可以用方向键导航，用 `Enter` 选中时间 #6050
 - Tree
-  - 对于未曾展开过的节点，不进行渲染 #6257
+  - 子节点在首次被展开之前不进行渲染 #6257
   - 新增 `check-descendants` 属性，设置 `lazy` 模式下勾选节点时，是否完全展开整个子树 #6235
 - Datepicker
   - type `datetimerange` 可以使用 `timeFormat` 格式化时间选择器 #6052
@@ -43,9 +46,13 @@
   - 提升性能，修复组件销毁时可能导致 Vue dev-tool 卡死的问题 #6151
 
 非兼容性更新：
+- Button
+  - `size` 属性不再接受 `large` 值。现在 Button 默认为最大尺寸，可接受 `medium`、`small` 和 `mini`
 - Dialog
   - 移除 `size` 属性。现在 Dialog 的尺寸由 `width` 和 `fullscreen` 控制
   - 移除通过 `v-model` 控制 Dialog 的显示和隐藏
+- Slider
+  - `change` 事件现在仅响应用户交互
 - Select
   - `change` 事件现在仅响应用户交互
 - Rate
