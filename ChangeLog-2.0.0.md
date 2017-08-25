@@ -1,6 +1,6 @@
 新特性：
 - Button
-  - 新增 `round` 属性 #6643
+  - 新增 `round` 属性，用于圆角按钮 #6643
   - `size` 属性现在可以赋值为 `medium` #6643
 - TimeSelect
   - 可以用 `Up`、`Down` 导航，用 `Enter` 选中时间 #6023
@@ -31,6 +31,9 @@
   - 新增 `tab-position` 属性，控制选项面板内容显示的上、下、左、右四个方向，#6096
 - Radio
   - 增加无障碍访问支持 #6101
+  - 增加 `border` 属性和 `size` 属性 #6690
+- Checkbox
+  - 增加 `border` 属性和 `size` 属性 #6690
 修复：
 - DatePicker
   - 选择周数时，`v-model` 结果返回该周第二天 #6038
@@ -47,7 +50,7 @@
 
 非兼容性更新：
 - Button
-  - `size` 属性不再接受 `large` 值。现在 Button 默认为最大尺寸，可接受 `medium`、`small` 和 `mini`
+  - `size` 属性不再接受 `large` 值，可接受 `medium`、`small` 和 `mini`
 - Dialog
   - 移除 `size` 属性。现在 Dialog 的尺寸由 `width` 和 `fullscreen` 控制
   - 移除通过 `v-model` 控制 Dialog 的显示和隐藏
@@ -59,7 +62,11 @@
   - `text-template` 更名为 `score-template`
   - `change` 事件现在仅响应用户交互
 - Dropdown
-  - `menu-align` 属性变更为 `placement`，增加更多方位属性。 #6241
+  - `menu-align` 属性变更为 `placement`，增加更多方位属性
+- Radio
+  - RadioGroup 的 `size` 属性不再接受 `large` 值，可接受 `medium`、`small` 和 `mini`
+- Checkbox
+  - CheckboxGroup 的 `size` 属性不再接受 `large` 值，可接受 `medium`、`small` 和 `mini`
 
 ##
 <sup>*</sup> 在网站上动态渲染任意 HTML 是非常危险的，因为容易导致 [XSS 攻击](https://en.wikipedia.org/wiki/Cross-site_scripting)。因此请在 `dangerouslyUseHTMLString` 打开的情况下，确保 `message` 的内容是可信的，**永远不要**将用户提交的内容赋值给 `message` 属性。
