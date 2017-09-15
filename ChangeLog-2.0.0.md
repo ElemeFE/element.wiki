@@ -13,6 +13,8 @@
   - type `datetimerange` 可以使用 `timeFormat` 格式化时间选择器 #6052
 - MessageBox
   - 新增 `closeOnHashChange` 属性 #6043
+  - 新增 `center` 属性，提供居中布局
+  - 新增 `roundButton` 属性，使得内部按钮为圆角按钮
   - 新增 `dangerouslyUseHTMLString` 属性，使得 `message` 支持传入 HTML 字符串<sup>*</sup> #6043
 - Dialog
   - 新增 `width`、`fullscreen`、`append-to-body` 属性，支持嵌套使用
