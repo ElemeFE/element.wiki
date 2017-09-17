@@ -13,18 +13,21 @@
   - type `datetimerange` 可以使用 `timeFormat` 格式化时间选择器 #6052
 - MessageBox
   - 新增 `closeOnHashChange` 属性 #6043
-  - 新增 `center` 属性，提供居中布局
-  - 新增 `roundButton` 属性，使得内部按钮为圆角按钮
+  - 新增 `center` 属性，提供居中布局 #7029
+  - 新增 `roundButton` 属性，使得内部按钮为圆角按钮 #7029
   - 新增 `dangerouslyUseHTMLString` 属性，使得 `message` 支持传入 HTML 字符串<sup>*</sup> #6043
 - Dialog
   - 新增 `width`、`fullscreen`、`append-to-body` 属性，支持嵌套使用
-  - 新增 `center` 属性，提供居中布局
+  - 新增 `center` 属性，提供居中布局 #7042
   - 新增 `focus-after-closed`、`focus-after-open`属性，支持无障碍访问 #6511
 - ColorPicker
   - 增加手动输入色值的支持 #6167
+  - 新增 `size` 属性，用于控制组件的大小 #7026
+  - 新增 `disabled` 属性，用于禁用组件 #7026
 - Message
   - 图标部分使用 icon 代替图片，从而支持通过 CSS 修改图标背景色 #6207
   - 新增 `dangerouslyUseHTMLString` 属性，使得 `message` 属性支持传入 HTML 字符串<sup>*</sup> #6207
+  - 新增 `center` 属性，提供居中布局 #6875
 - Notification
   - 新增 `position` 属性，用来配置 Notification 出现的位置 #6231
   - 新增 `dangerouslyUseHTMLString` 属性，使得 `message` 属性支持传入 HTML 字符串<sup>*</sup> #6231
@@ -37,6 +40,10 @@
   - 增加 `border` 属性和 `size` 属性 #6690
 - Checkbox
   - 增加 `border` 属性和 `size` 属性 #6690
+- Alert
+  - 新增 `center` 属性，提供居中布局 #6876
+- Menu
+  - 新增 `background-color`、`text-color` 和 `active-text-color` 属性，分别用于设置菜单的背景色、菜单的文字颜色和当前激活菜单的文字颜色 #7064
 
 修复：
 - DatePicker
@@ -71,6 +78,14 @@
   - RadioGroup 的 `size` 属性不再接受 `large` 值，可接受 `medium`、`small` 和 `mini`
 - Checkbox
   - CheckboxGroup 的 `size` 属性不再接受 `large` 值，可接受 `medium`、`small` 和 `mini`
+- Transfer
+  - `footer-format` 属性更名为 `format`
+- Switch
+  - `on-text` 和 `off-text` 属性不再有默认值
+- Tag
+  - `type` 属性现在支持 `success`、`info`、`warning` 和 `danger` 四个值
+- Menu
+  - 移除 `theme` 属性。现在通过 `background-color`、`text-color` 和 `active-text-color` 属性进行颜色的自定义
 
 ##
 <sup>*</sup> 在网站上动态渲染任意 HTML 是非常危险的，因为容易导致 [XSS 攻击](https://en.wikipedia.org/wiki/Cross-site_scripting)。因此请在 `dangerouslyUseHTMLString` 打开的情况下，确保 `message` 的内容是可信的，**永远不要**将用户提交的内容赋值给 `message` 属性。
