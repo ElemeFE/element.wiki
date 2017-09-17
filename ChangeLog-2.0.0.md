@@ -1,4 +1,4 @@
-新特性：
+## 新特性
 - Button
   - 新增 `round` 属性，用于圆角按钮 #6643
   - `size` 属性现在可以赋值为 `medium` #6643
@@ -45,7 +45,7 @@
 - Menu
   - 新增 `background-color`、`text-color` 和 `active-text-color` 属性，分别用于设置菜单的背景色、菜单的文字颜色和当前激活菜单的文字颜色 #7064
 
-修复：
+## 修复
 - DatePicker
   - 选择周数时，`v-model` 结果返回该周第二天 #6038
   - 在 `daterange` 类型中，第一次的输入会被清空 #6021
@@ -59,7 +59,7 @@
 - Select
   - 提升性能，修复组件销毁时可能导致 Vue dev-tool 卡死的问题 #6151
 
-非兼容性更新：
+## 非兼容性更新
 - Button
   - `size` 属性不再接受 `large` 值，可接受 `medium`、`small` 和 `mini`
 - Dialog
