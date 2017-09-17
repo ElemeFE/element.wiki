@@ -37,6 +37,7 @@
   - 增加 `border` 属性和 `size` 属性 #6690
 - Checkbox
   - 增加 `border` 属性和 `size` 属性 #6690
+
 修复：
 - DatePicker
   - 选择周数时，`v-model` 结果返回该周第二天 #6038
