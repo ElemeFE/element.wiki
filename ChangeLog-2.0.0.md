@@ -44,6 +44,10 @@
   - 新增 `center` 属性，提供居中布局 #6876
 - Menu
   - 新增 `background-color`、`text-color` 和 `active-text-color` 属性，分别用于设置菜单的背景色、菜单的文字颜色和当前激活菜单的文字颜色 #7064
+- Form
+  - 新增 `inline-message` 属性，设置后校验信息以行内样式显示 #7032
+- Input
+  - 新增 `suffix`、`prefix` 的 slot，以及 `suffixIcon`、`prefixIcon`属性，用于给输入框内部增加前置和后置内容 #7032
 
 ## 修复
 - DatePicker
@@ -86,6 +90,8 @@
   - `type` 属性现在支持 `success`、`info`、`warning` 和 `danger` 四个值
 - Menu
   - 移除 `theme` 属性。现在通过 `background-color`、`text-color` 和 `active-text-color` 属性进行颜色的自定义
+- Input
+  - 移除 `icon` 属性。现在通过 `suffixIcon` 属性或者 `suffix slot`来实现
 
 ##
 <sup>*</sup> 在网站上动态渲染任意 HTML 是非常危险的，因为容易导致 [XSS 攻击](https://en.wikipedia.org/wiki/Cross-site_scripting)。因此请在 `dangerouslyUseHTMLString` 打开的情况下，确保 `message` 的内容是可信的，**永远不要**将用户提交的内容赋值给 `message` 属性。
