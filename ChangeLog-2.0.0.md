@@ -45,7 +45,8 @@
 - Menu
   - 新增 `background-color`、`text-color` 和 `active-text-color` 属性，分别用于设置菜单的背景色、菜单的文字颜色和当前激活菜单的文字颜色 #7064
 - Form
-  - 新增 `inline-message` 属性，设置后校验信息以行内样式显示 #7032
+  - 新增 `inline-message` 属性，设置后校验信息会以行内样式显示 #7032
+  - 新增 `status-icon` 属性，用于在输入框中显示校验结果反馈图标 #7032
 - Input
   - 新增 `suffix`、`prefix` 的 slot，以及 `suffixIcon`、`prefixIcon`属性，用于给输入框内部增加前置和后置内容 #7032
 
