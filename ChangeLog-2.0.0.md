@@ -79,6 +79,7 @@
   - `change` 事件现在仅响应用户交互
 - Dropdown
   - `menu-align` 属性变更为 `placement`，增加更多方位属性
+  - `size` 属性现在影响 Dropdown 的大小
 - Radio
   - RadioGroup 的 `size` 属性不再接受 `large` 值，可接受 `medium`、`small` 和 `mini`
 - Checkbox
