@@ -6,11 +6,13 @@
   - 可以用 `Up`、`Down` 导航，用 `Enter` 选中时间 #6023
 - TimePicker
   - 可以用方向键导航，用 `Enter` 选中时间 #6050
+  - 新增 `start-placeholder` 和 `end-placeholder`，用于设置范围选择时两个输入框的占位符 #7169
 - Tree
   - 子节点在首次被展开之前不进行渲染 #6257
   - 新增 `check-descendants` 属性，设置 `lazy` 模式下勾选节点时，是否完全展开整个子树 #6235
 - Datepicker
-  - type `datetimerange` 可以使用 `timeFormat` 格式化时间选择器 #6052
+  - type 为 `datetimerange` 时可以使用 `timeFormat` 格式化时间选择器 #6052
+  - 新增 `start-placeholder` 和 `end-placeholder`，用于设置范围选择时两个输入框的占位符 #7169
 - MessageBox
   - 新增 `closeOnHashChange` 属性 #6043
   - 新增 `center` 属性，提供居中布局 #7029
@@ -29,8 +31,9 @@
   - 新增 `dangerouslyUseHTMLString` 属性，使得 `message` 属性支持传入 HTML 字符串<sup>*</sup> #6207
   - 新增 `center` 属性，提供居中布局 #6875
 - Notification
-  - 新增 `position` 属性，用来配置 Notification 出现的位置 #6231
+  - 新增 `position` 属性，用于配置 Notification 出现的位置 #6231
   - 新增 `dangerouslyUseHTMLString` 属性，使得 `message` 属性支持传入 HTML 字符串<sup>*</sup> #6231
+  - 新增 `showClose` 属性，用于隐藏关闭按钮 #6402
 - Rate
   - 新增 `show-score` 属性，控制是否在右侧显示当前分数，#6295
 - Tabs
@@ -48,7 +51,7 @@
   - 新增 `inline-message` 属性，设置后校验信息会以行内样式显示 #7032
   - 新增 `status-icon` 属性，用于在输入框中显示校验结果反馈图标 #7032
 - Input
-  - 新增 `suffix`、`prefix` 的 slot，以及 `suffixIcon`、`prefixIcon`属性，用于给输入框内部增加前置和后置内容 #7032
+  - 新增 `suffix`、`prefix` 的 slot，以及 `suffixIcon`、`prefixIcon` 属性，用于给输入框内部增加前置和后置内容 #7032
 
 ## 修复
 - DatePicker
@@ -65,25 +68,16 @@
   - 提升性能，修复组件销毁时可能导致 Vue dev-tool 卡死的问题 #6151
 
 ## 非兼容性更新
-- Button
-  - `size` 属性不再接受 `large` 值，可接受 `medium`、`small` 和 `mini`
+- 综合
+  - Button 和表单组件的 `size` 属性不再接受 `large` 值，可接受 `medium`、`small` 和 `mini`
+  - Pagination 的 `current-change` 事件和表单组件的 `change` 事件现在仅响应用户交互
 - Dialog
   - 移除 `size` 属性。现在 Dialog 的尺寸由 `width` 和 `fullscreen` 控制
   - 移除通过 `v-model` 控制 Dialog 的显示和隐藏
-- Slider
-  - `change` 事件现在仅响应用户交互
-- Select
-  - `change` 事件现在仅响应用户交互
 - Rate
   - `text-template` 更名为 `score-template`
-  - `change` 事件现在仅响应用户交互
 - Dropdown
   - `menu-align` 属性变更为 `placement`，增加更多方位属性
-  - `size` 属性现在影响 Dropdown 的大小
-- Radio
-  - RadioGroup 的 `size` 属性不再接受 `large` 值，可接受 `medium`、`small` 和 `mini`
-- Checkbox
-  - CheckboxGroup 的 `size` 属性不再接受 `large` 值，可接受 `medium`、`small` 和 `mini`
 - Transfer
   - `footer-format` 属性更名为 `format`
 - Switch
@@ -95,6 +89,8 @@
 - Input
   - 移除 `icon` 属性。现在通过 `suffix-icon` 属性或者 `suffix` 具名 slot 来加入尾部图标
   - 移除 `on-icon-click` 属性和 `click` 事件。现在如果需要为输入框中的图标添加点击事件，请以具名 slot 的方式添加图标
+- Autocomplete
+  - 移除 `custom-item` 属性。现在通过 `scoped slot` 自定义输入建议列表项的内容
 
 ##
 <sup>*</sup> 在网站上动态渲染任意 HTML 是非常危险的，因为容易导致 [XSS 攻击](https://en.wikipedia.org/wiki/Cross-site_scripting)。因此请在 `dangerouslyUseHTMLString` 打开的情况下，确保 `message` 的内容是可信的，**永远不要**将用户提交的内容赋值给 `message` 属性。
