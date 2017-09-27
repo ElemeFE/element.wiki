@@ -55,7 +55,7 @@
 - Input
   - 新增 `suffix`、`prefix` 的 slot，以及 `suffixIcon`、`prefixIcon` 属性，用于给输入框内部增加前置和后置内容 #7032
 - Breadcrumb
-  - 新增 `separator-class` 属性，可使用图表作为分隔符
+  - 新增 `separator-class` 属性，可使用图标作为分隔符
 
 ## 修复
 - DatePicker
@@ -75,6 +75,7 @@
 - 综合
   - Button 和表单组件的 `size` 属性不再接受 `large` 值，可接受 `medium`、`small` 和 `mini`
   - Pagination 的 `current-change` 事件和表单组件的 `change` 事件现在仅响应用户交互
+  - 为了方便使用第三方图标，Button 的 `icon` 属性、Input 的 `prefix-icon` 和 `suffix-icon` 属性、Steps 的 `icon` 属性现在需要传入完整的图标类名
 - Dialog
   - 移除 `size` 属性。现在 Dialog 的尺寸由 `width` 和 `fullscreen` 控制
   - 移除通过 `v-model` 控制 Dialog 的显示和隐藏
