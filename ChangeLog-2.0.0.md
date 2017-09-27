@@ -10,6 +10,8 @@
 - Tree
   - 子节点在首次被展开之前不进行渲染 #6257
   - 新增 `check-descendants` 属性，设置 `lazy` 模式下勾选节点时，是否完全展开整个子树 #6235
+- Tag
+  - 新增 `size` 属性
 - Datepicker
   - type 为 `datetimerange` 时可以使用 `timeFormat` 格式化时间选择器 #6052
   - 新增 `start-placeholder` 和 `end-placeholder`，用于设置范围选择时两个输入框的占位符 #7169
@@ -52,6 +54,8 @@
   - 新增 `status-icon` 属性，用于在输入框中显示校验结果反馈图标 #7032
 - Input
   - 新增 `suffix`、`prefix` 的 slot，以及 `suffixIcon`、`prefixIcon` 属性，用于给输入框内部增加前置和后置内容 #7032
+- Breadcrumb
+  - 新增 `separator-class` 属性，可使用图表作为分隔符
 
 ## 修复
 - DatePicker
