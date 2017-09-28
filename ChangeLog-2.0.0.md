@@ -70,6 +70,8 @@
   - 当含有下拉框时，下拉框的打开和关闭会造成文字虚晃的问题 #6088
 - Select
   - 提升性能，修复组件销毁时可能导致 Vue dev-tool 卡死的问题 #6151
+- Steps
+  - 新增 `simple` 属性，开启简洁风格的步骤条。
 
 ## 非兼容性更新
 - 综合
@@ -98,6 +100,9 @@
   - 移除 `custom-item` 属性。现在通过 `scoped slot` 自定义输入建议列表项的内容
 - Table
   - 移除通过 `inline-template` 自定义列模板的功能。
+- Steps
+  - 移除 `center` 属性。
+  - 现在步骤条将默认充满父容器
 
 ##
 <sup>*</sup> 在网站上动态渲染任意 HTML 是非常危险的，因为容易导致 [XSS 攻击](https://en.wikipedia.org/wiki/Cross-site_scripting)。因此请在 `dangerouslyUseHTMLString` 打开的情况下，确保 `message` 的内容是可信的，**永远不要**将用户提交的内容赋值给 `message` 属性。
