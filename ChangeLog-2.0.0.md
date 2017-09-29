@@ -55,28 +55,28 @@
 - Input
   - 新增 `suffix`、`prefix` 的 slot，以及 `suffixIcon`、`prefixIcon` 属性，用于给输入框内部增加前置和后置内容 #7032
 - Breadcrumb
-  - 新增 `separator-class` 属性，可使用图标作为分隔符
+  - 新增 `separator-class` 属性，可使用图标作为分隔符 #7203
+- Steps
+  - 新增 `simple` 属性，用于开启简洁风格的步骤条 #7274
 
 ## 修复
 - DatePicker
-  - 选择周数时，`v-model` 结果返回该周第二天 #6038
-  - 在 `daterange` 类型中，第一次的输入会被清空 #6021
+  - 选择周数时，`v-model` 结果返回该周第二天的问题 #6038
+  - 在 `daterange` 类型中，第一次的输入会被清空的问题 #6021
 - DateTimePicker
-  - 和 TimePicker 的相互影响 #6090
-  - 选择时间小时和秒可超出限制 #6076
+  - 和 TimePicker 相互影响的问题 #6090
+  - 选择时间小时和秒可超出限制的问题 #6076
 - TimePicker
-  - 失去焦点时正确改变 `v-model` 的值 #6023
+  - 失去焦点时无法正确改变 `v-model` 值的问题 #6023
 - Dialog
   - 当含有下拉框时，下拉框的打开和关闭会造成文字虚晃的问题 #6088
 - Select
   - 提升性能，修复组件销毁时可能导致 Vue dev-tool 卡死的问题 #6151
-- Steps
-  - 新增 `simple` 属性，开启简洁风格的步骤条。
 
 ## 非兼容性更新
 - 综合
   - Button 和表单组件的 `size` 属性不再接受 `large` 值，可接受 `medium`、`small` 和 `mini`
-  - Pagination 的 `current-change` 事件和表单组件的 `change` 事件现在仅响应用户交互
+  - 表单组件的 `change` 事件和 Pagination 的 `current-change` 事件现在仅响应用户交互
   - 为了方便使用第三方图标，Button 的 `icon` 属性、Input 的 `prefix-icon` 和 `suffix-icon` 属性、Steps 的 `icon` 属性现在需要传入完整的图标类名
 - Dialog
   - 移除 `size` 属性。现在 Dialog 的尺寸由 `width` 和 `fullscreen` 控制
