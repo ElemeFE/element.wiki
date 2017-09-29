@@ -1,4 +1,6 @@
 ## 新特性
+- 综合
+  - 新增 `theme-chalk` 主题
 - Button
   - 新增 `round` 属性，用于圆角按钮 #6643
   - `size` 属性现在可以赋值为 `medium` #6643
@@ -99,9 +101,9 @@
 - Autocomplete
   - 移除 `custom-item` 属性。现在通过 `scoped slot` 自定义输入建议列表项的内容
 - Table
-  - 移除通过 `inline-template` 自定义列模板的功能。
+  - 移除通过 `inline-template` 自定义列模板的功能
 - Steps
-  - 移除 `center` 属性。
+  - 移除 `center` 属性
   - 现在步骤条将默认充满父容器
 
 ##
