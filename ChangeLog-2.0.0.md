@@ -1,9 +1,9 @@
 ## 新特性
 - 综合
   - 新增 `theme-chalk` 主题
+  - 增强以下组件的可访问性：
 - Button
   - 新增 `round` 属性，用于圆角按钮 #6643
-  - `size` 属性现在可以赋值为 `medium` #6643
 - TimeSelect
   - 可以用 `Up`、`Down` 导航，用 `Enter` 选中时间 #6023
 - TimePicker
@@ -117,7 +117,6 @@
   - Added a new theme: `theme-chalk`
 - Button
   - Added `round` attribute. It's used for round-cornered Buttons #6643
-  - Now `size` attribute can be set to `medium` #6643
 - TimeSelect
   - Now can be navigated by `Up` and `Down`, and hitting `Enter` selects the time #6023
 - TimePicker
