@@ -78,8 +78,8 @@
 ## 非兼容性更新
 - 综合
   - 移除 `theme-default`
-  - Button 和表单组件的 `size` 属性不再接受 `large` 值，可接受 `medium`、`small` 和 `mini`
   - 表单组件的 `change` 事件和 Pagination 的 `current-change` 事件现在仅响应用户交互
+  - Button 和表单组件的 `size` 属性不再接受 `large` 值，可接受 `medium`、`small` 和 `mini`
   - 为了方便使用第三方图标，Button 的 `icon` 属性、Input 的 `prefix-icon` 和 `suffix-icon` 属性、Steps 的 `icon` 属性现在需要传入完整的图标类名
 - Dialog
   - 移除 `size` 属性。现在 Dialog 的尺寸由 `width` 和 `fullscreen` 控制
@@ -193,8 +193,8 @@
 ## Breaking changes
 - General
   - Removed `theme-default`
-  - `size` attribute of Button and form components can no longer be set to `large`. Now it accepts `medium`, `small` and `mini`
   - `change` event of form components and `current-change` event of Pagination now only triggers on user interaction
+  - `size` attribute of Button and form components can no longer be set to `large`. Now it accepts `medium`, `small` and `mini`
   - To facilitate the use of third-party icons, `icon` attribute of Button and Steps, `prefix-icon` and `suffix-icon` attributes of Input now required a full class name
 - Dialog
   - Removed `size` attribute. Now the size of Dialog can be configured by `width` and `fullscreen`
