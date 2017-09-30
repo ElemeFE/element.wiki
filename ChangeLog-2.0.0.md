@@ -1,7 +1,7 @@
 ## 新特性
 - 综合
   - 新增 `theme-chalk` 主题
-  - 增强以下组件的可访问性：
+  - 增强以下组件的可访问性：Alert、AutoComplete、Breadcrumb、Button、Checkbox、Collapse、Input、InputNumber、Menu、Progress、Radio、Rate、Slider、Switch、Upload
 - Button
   - 新增 `round` 属性，用于圆角按钮 #6643
 - TimeSelect
@@ -43,7 +43,6 @@
 - Tabs
   - 新增 `tab-position` 属性，控制选项面板内容显示的上、下、左、右四个方向 #6096
 - Radio
-  - 增加无障碍访问支持 #6101
   - 增加 `border` 属性和 `size` 属性 #6690
 - Checkbox
   - 增加 `border` 属性和 `size` 属性 #6690
@@ -83,7 +82,7 @@
   - 为了方便使用第三方图标，Button 的 `icon` 属性、Input 的 `prefix-icon` 和 `suffix-icon` 属性、Steps 的 `icon` 属性现在需要传入完整的图标类名
 - Dialog
   - 移除 `size` 属性。现在 Dialog 的尺寸由 `width` 和 `fullscreen` 控制
-  - 移除通过 `v-model` 控制 Dialog 的显示和隐藏
+  - 移除通过 `v-model` 控制 Dialog 显示和隐藏的功能
 - Rate
   - `text-template` 更名为 `score-template`
 - Dropdown
@@ -115,6 +114,7 @@
 ## New features
 - General
   - Added a new theme: `theme-chalk`
+  - Accessibility of the following components are improved: Alert, AutoComplete, Breadcrumb, Button, Checkbox, Collapse, Input, InputNumber, Menu, Progress, Radio, Rate, Slider, Switch, Upload
 - Button
   - Added `round` attribute. It's used for round-cornered Buttons #6643
 - TimeSelect
@@ -173,3 +173,49 @@
   - Added `separator-class` attribute to support icons as item separators #7203
 - Steps
   - Added `simple` attribute to activate simple-styled Steps #7274
+
+## Bug fixes
+- DatePicker
+  - Fixed `v-model` returning the second day of the selected week in week mode #6038
+  - Fixed the first input being cleared in `daterange` type #6021
+- DateTimePicker
+  - Fixed DateTimePicker and TimePicker affecting each other when picked #6090
+  - Fixed hour and second can be beyond limit when selecting time #6076
+- TimePicker
+  - Fixed `v-model` not update correctly when blurred #6023
+- Dialog
+  - Fixed texts having blurry edges when opening and closing nesting dropdowns #6088
+- Select
+  - Improved performance. Now Vue dev-tool won't crash when a large number of Selects are destroyed #6151
+
+## Breaking changes
+- General
+  - Removed `theme-default`
+  - `size` attribute of Button and form components can no longer be set to `large`. Now it accepts `medium`, `small` and `mini`
+  - `change` event of form components and `current-change` event of Pagination now only triggers on user interaction
+  - To facilitate the use of third-party icons, `icon` attribute of Button and Steps, `prefix-icon` and `suffix-icon` attributes of Input now required a full class name
+- Dialog
+  - Removed `size` attribute. Now the size of Dialog can be configured by `width` and `fullscreen`
+  - Now the visibility of Dialog cannot be controlled by `v-model`
+- Rate
+  - `text-template` is renamed to `score-template`
+- Dropdown
+  - `menu-align` is renamed to `placement`. Now it supports more positions
+- Transfer
+  - `footer-format` is renamed to `format`
+- Switch
+  - `on-text` and `off-text` attributes now don't have default values
+- Tag
+  - `type` attribute now accepts `success`, `info`, `warning` and `danger`
+- Menu
+  - Removed `theme` attribute. The color of Menu can be configured using `background-color`, `text-color` and `active-text-color`
+- Input
+  - Removed `icon` attribute. Now the suffix icon can be configured using `suffix-icon` attribute or `suffix` named slot
+  - Removed `on-icon-click` attribute and `click` event. Now to add click handler on icons, please use named slots
+- Autocomplete
+  - Removed `custom-item` attribute. Now the template of input suggestions can be customized using `scoped slot`
+- Table
+  - Removed support for customizing column template using `inline-template`
+- Steps
+  - Removed `center` attribute
+  - Now the Steps will fill its parent container by default
