@@ -1,7 +1,8 @@
 ## 新特性
 - 综合
   - 新增 `theme-chalk` 主题
-  - 增强以下组件的可访问性：Alert、AutoComplete、Breadcrumb、Button、Checkbox、Collapse、Input、InputNumber、Menu、Progress、Radio、Rate、Slider、Switch、Upload
+  - 增强以下组件的可访问性：Alert、AutoComplete、Breadcrumb、Button、Checkbox、Collapse、Input、InputNumber、Menu、Progress、Radio、Rate、Slider、Switch 和 Upload
+  - 新增布局组件 Container、Header、Aside、Main 和 Footer
 - Button
   - 新增 `round` 属性，用于圆角按钮 #6643
 - TimeSelect
@@ -113,8 +114,9 @@
 
 ## New features
 - General
-  - Added a new theme: `theme-chalk`
+  - A new theme: `theme-chalk`
   - Accessibility of the following components are improved: Alert, AutoComplete, Breadcrumb, Button, Checkbox, Collapse, Input, InputNumber, Menu, Progress, Radio, Rate, Slider, Switch, Upload
+  - Layout components: Container, Header, Aside, Main, Footer
 - Button
   - Added `round` attribute. It's used for round-cornered Buttons #6643
 - TimeSelect
