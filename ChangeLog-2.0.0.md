@@ -85,7 +85,7 @@
   - 移除 `size` 属性。现在 Dialog 的尺寸由 `width` 和 `fullscreen` 控制
   - 移除通过 `v-model` 控制 Dialog 显示和隐藏的功能
 - Rate
-  - `text-template` 更名为 `score-template`
+  - `text-template` 属性更名为 `score-template`
 - Dropdown
   - `menu-align` 属性变更为 `placement`，增加更多方位属性
 - Transfer
