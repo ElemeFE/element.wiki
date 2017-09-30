@@ -193,9 +193,9 @@
 ## Breaking changes
 - General
   - Removed `theme-default`
-  - `change` event of form components and `current-change` event of Pagination now only triggers on user interaction
-  - `size` attribute of Button and form components can no longer be set to `large`. Now it accepts `medium`, `small` and `mini`
-  - To facilitate the use of third-party icons, `icon` attribute of Button and Steps, `prefix-icon` and `suffix-icon` attributes of Input now required a full class name
+  - `change` event of form components and `current-change` event of Pagination now only trigger on user interaction
+  - `size` attribute of Button and form components can no longer be set to `large`. Now they accept `medium`, `small` and `mini`
+  - To facilitate the use of third-party icons, `icon` attribute of Button and Steps, `prefix-icon` and `suffix-icon` attributes of Input now require a full class name
 - Dialog
   - Removed `size` attribute. Now the size of Dialog can be configured by `width` and `fullscreen`
   - Now the visibility of Dialog cannot be controlled by `v-model`
