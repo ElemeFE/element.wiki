@@ -3,6 +3,7 @@
 - 修复使用 Menu 时控制台报错的问题，#7321
 - ColorPicker 新增 `popper-class` 属性，#7351
 - 修复 Button 的 `disabled` 属性无效的问题，#7352
+- Loading 配置对象新增 `spinner` 和 `background` 字段，支持自定义加载图标和背景色，#7390
 
 ##
 
