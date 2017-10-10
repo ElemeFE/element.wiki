@@ -1,2 +1,4 @@
 - Loading 配置对象新增 `spinner` 和 `background` 字段，支持自定义加载图标和背景色，#7390
 - Autocomplete 新增 `debounce` 属性，#7413
+- Upload 新增 `limit` 和 `on-exceed` 字段，支持上传文件个数限制
+- Menu 新增 `open` 和 `close` 方法，支持手动打开关闭 SubMenu
