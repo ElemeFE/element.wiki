@@ -1,0 +1,2 @@
+- Loading 配置对象新增 `spinner` 和 `background` 字段，支持自定义加载图标和背景色，#7390
+- Autocomplete 新增 `debounce` 属性，#7413
