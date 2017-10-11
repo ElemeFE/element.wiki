@@ -3,6 +3,7 @@
 - Upload 新增 `limit` 和 `on-exceed` 属性，支持对上传文件的个数进行限制，#7405
 - Menu 新增 `open` 和 `close` 方法，支持手动打开和关闭 SubMenu，#7412
 - DatePicker 新增 `value-format` 属性，支持自定义绑定值的格式，#7367
+- Form 和 Form-item 新增 size 属性，用于控制表单内组件的尺寸
 
 非兼容性更新：
 - DatePicker 的 `change` 事件参数现在为绑定值，格式由 `value-format` 控制
