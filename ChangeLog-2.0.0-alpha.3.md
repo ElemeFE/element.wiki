@@ -1,4 +1,6 @@
+- 全局增加 `size` 配置，用于控制组件尺寸
 - Loading 配置对象新增 `spinner` 和 `background` 字段，支持自定义加载图标和背景色，#7390
 - Autocomplete 新增 `debounce` 属性，#7413
 - Upload 新增 `limit` 和 `on-exceed` 字段，支持上传文件个数限制
 - Menu 新增 `open` 和 `close` 方法，支持手动打开关闭 SubMenu
+- Form 和 Form-item 新增 `size` 属性，用于控制表单内组件的尺寸
