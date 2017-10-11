@@ -1,4 +1,4 @@
-- 全局增加 `size` 配置，用于控制组件尺寸
+- 全局新增 `size` 配置，用于控制组件尺寸
 - Loading 配置对象新增 `spinner` 和 `background` 字段，支持自定义加载图标和背景色，#7390
 - Autocomplete 新增 `debounce` 属性，#7413
 - Upload 新增 `limit` 和 `on-exceed` 字段，支持上传文件个数限制
