@@ -2,7 +2,7 @@
 - Autocomplete 新增 `debounce` 属性，#7413
 - Upload 新增 `limit` 和 `on-exceed` 属性，支持对上传文件的个数进行限制，#7405
 - Menu 新增 `open` 和 `close` 方法，支持手动打开和关闭 SubMenu，#7412
-- DatePicker 新增 `value-format` 属性，支持自定义绑定值的格式，#7367
+- DatePicker 新增 `value-format` 属性，支持对绑定值的格式进行自定义，#7367
 - Form 和 Form-item 新增 size 属性，用于控制表单内组件的尺寸
 
 非兼容性更新：
