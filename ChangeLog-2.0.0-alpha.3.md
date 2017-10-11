@@ -3,8 +3,9 @@
 - Upload 新增 `limit` 和 `on-exceed` 属性，支持对上传文件的个数进行限制，#7405
 - Menu 新增 `open` 和 `close` 方法，支持手动打开和关闭 SubMenu，#7412
 - DatePicker 新增 `value-format` 属性，支持对绑定值的格式进行自定义，#7367
-- Form 和 Form-item 新增 size 属性，用于控制表单内组件的尺寸
-- TimePicker 新增 `arrow-control` 属性，提供另一种交互形式，#7438
+- Form 和 Form-item 新增 size 属性，用于控制表单内组件的尺寸 #7428
+- Form `validate` 方法在不传入 callback 的情况下返回 promise #7405
+- TimePicker 新增 `arrow-control` 属性，提供另一种交互形式 #7438
 - DateTimePicker 新增 `time-arrow-control` 属性，用于开启时间选择器的 `arrow-control`，#7438
 
 非兼容性更新：
