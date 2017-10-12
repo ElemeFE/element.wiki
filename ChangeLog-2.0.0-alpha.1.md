@@ -177,6 +177,8 @@
   - Added `separator-class` attribute to support icons as item separators #7203
 - Steps
   - Added `simple` attribute to activate simple-styled Steps #7274
+- Pagination
+  - Added `prev-text` and `next-text` attributes to customize texts of previous page and next page #7005
 
 ## Bug fixes
 - DatePicker
