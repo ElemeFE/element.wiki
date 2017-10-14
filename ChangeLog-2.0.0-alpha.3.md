@@ -9,5 +9,5 @@
 - DateTimePicker 新增 `time-arrow-control` 属性，用于开启时间选择器的 `arrow-control`，#7438
 
 非兼容性更新：
-- DatePicker 的 `change` 事件参数现在为绑定值，格式由 `value-format` 控制
+- DatePicker 的 `change` 事件参数现在为组件的绑定值，格式由 `value-format` 控制
 - Input 组件的 `change` 事件现在仅在输入框失去焦点或用户按下回车时触发，与原生 input 元素一致。如果需要，可以使用 `input` 事件
