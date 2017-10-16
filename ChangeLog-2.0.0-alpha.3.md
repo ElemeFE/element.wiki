@@ -55,14 +55,14 @@
 
     Now when you import Element, you can add a global config object with a `size` prop to configure default sizes for all components:
     
-    Fully import：
+    Fully import:
     ```JS
     import Vue from 'vue'
     import Element from 'element-ui'
     Vue.use(Element, { size: 'small' })
     ```
     
-    Partial import
+    Partial import:
     ```JS
     import Vue from 'vue'
     import { Button } from 'element-ui'
