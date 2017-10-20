@@ -1,5 +1,6 @@
 ## 新特性
 - 综合
+  - 新增 TypeScript 类型声明
   - 重绘了全部图标，并新增了部分图标
   - 为部分非兼容性更新增加控制台警告，方便迁移项目。当你在项目中使用了被移除或更名了的属性或事件时，控制台会出现一条警告，例如：
     ```
@@ -38,6 +39,7 @@
 
 ## New features
 - General
+  - Added TypeScript typings
   - All existing icons are redesigned. Some new icons are added.
   - To help you migrate from Element 1.x, we added some console warnings against deprecated APIs. When you use a
  removed or renamed attribute or event in your project, you'll get a warning like this:
