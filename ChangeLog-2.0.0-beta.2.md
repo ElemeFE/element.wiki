@@ -1,0 +1,2 @@
+- 新增 Form 的 `clearValidate` 方法，用于清空所有表单项的验证信息，#7623
+- 新增 MessageBox 的 `inputType` 属性，用户指定内部输入框的类型，#7651

@@ -1,1 +1,0 @@
-- 新增 Form 的 `clearValidate` 方法，#7623
