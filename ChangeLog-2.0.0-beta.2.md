@@ -11,6 +11,8 @@
   - 新增 `header-row-style` 属性，用于指定表头行的样式
   - 新增 `header-cell-class-name` 属性，用于指定表头单元格的类名
   - 新增 `header-cell-style` 属性，用于指定表头单元格的样式
+  - Table Column
+    - 新增 `index` 属性，用于自定义索引
 
 ## 修复
 - Table
