@@ -3,6 +3,7 @@
 - 新增 MessageBox 的 `inputType` 属性，用户指定内部输入框的类型，#7651
 - Table
   - 支持 `object[key]` 方式的 `prop`
+  - 新增 `size` 属性，用于控制表格尺寸
   - 新增 `toggleRowExpanded` 方法，用于手动展开或关闭行
   - 新增 `cell-class-name` 属性，用于指定单元格的类名
   - 新增 `cell-style` 属性，用于指定单元格的样式
