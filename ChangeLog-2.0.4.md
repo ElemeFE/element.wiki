@@ -6,8 +6,8 @@
 
 ##
 
-- Improve accessibility for Cascader, Dropdown, Message, Notification, Popover, Tooltip and Tree
-- Fix Container resize when the width of viewport decreases, #8042
-- Fix Tree's `updateKeyChildren` incorrectly deleting child nodes, #8100
-- Fix bordered CheckboxButton's height when nested in a Form, #8100
-- Fix Menu's parsing error for custom colors, #8153 (by @zhouyixiang)
+- Improved accessibility for Cascader, Dropdown, Message, Notification, Popover, Tooltip and Tree
+- Fixed Container resize when the width of viewport decreases, #8042
+- Fixed Tree's `updateKeyChildren` incorrectly deleting child nodes, #8100
+- Fixed bordered CheckboxButton's height when nested in a Form, #8100
+- Fixed Menu's parsing error for custom colors, #8153 (by @zhouyixiang)
