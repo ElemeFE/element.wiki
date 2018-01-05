@@ -1,0 +1,10 @@
+- Dialog: remove DOM node after destroyed when appendToBody (#9005)
+- Table: add missing tooltip style when imported on demand (#9130)
+- Menu: add show-timeout,hide-timeout attributes (#8934)
+- refactor: fix some code issues (#6945)
+- fix the case parameter node is null (#9125)
+- DatePicker: fix event is undefined (#9122) @jpickwell
+- Menu: rerender activeIndex when menus changed, fixed #9092
+- Select: fix remove-tag event param
+- Input: remove blue border of Select when prepended/appended
+- Tabs: fix active bar width when only one tab
