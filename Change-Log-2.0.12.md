@@ -1,0 +1,1 @@
+- #9116 Fix InputNumber counter enters bug #9116
