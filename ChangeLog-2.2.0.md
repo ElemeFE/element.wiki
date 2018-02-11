@@ -8,6 +8,8 @@
   - 新增 `getNode`、`remove`、`append`、`insertBefore`、`insertAfter`、`getCheckedKeys`、`getHalfCheckedNodes`、`getHalfCheckedKeys` 方法和 `check` 事件，#9718 #9730
 - Transfer
   - 新增 `clearQuery` 方法，#9753
+- Select
+  - 新增 `popper-append-to-body` 属性，#9782
 
 ### 修复
 - Table
