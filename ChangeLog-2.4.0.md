@@ -38,12 +38,13 @@
   - 修复通过空格可以选中被禁用的 Radio 的问题，#11303
 - MessageBox
   - 修复连续打开两个 MessageBox 时 `el-popup-parent--hidden` 无法移除的问题，#11371
+
 ##
 
 ### New features
 - General
   - Dev tool and bundler is switched to native webpack, #11216
-  - Allow user to set initial z-index for modal boxes, #11257
+  - Now you can globally set the initial z-index of popups, #11257
 - Autocomplete
   - Added `hide-loading` attribute, #11260
 - Button
@@ -54,7 +55,7 @@
   - Added `before-leave` attribute, #11259
   - Added `lazy` attribute, #11167（by @Kingwl）
 - Table
-  - Added `sort` method to manually sort table, #11311
+  - Added `sort` method to manually sort the table, #11311
 
 ### Bug fixes
 - Input
@@ -68,15 +69,15 @@
 - Tooltip
   - Fixed arrow not positioned correctly when content is empty, #11335
 - Autocomplete
-  - Fixed incorrect input suggestions after deleting search content quickly, #11323
+  - Fixed incorrect input suggestions after deleting keyword quickly, #11323
 - ColorPicker
-  - Prevent `active-change` event when picker is closed, #11304
+  - Fixed `active-change` event incorrectly triggering when picker dropdown is closed, #11304
 - Table
   - Fixed style error of oversized filter panel, #11314
-  - Fixed currently selected row is not retained when the table is sorted, #11348
+  - Fixed currently selected row not retained when the table is sorted, #11348
 - Checkbox
-  - Fixed the single checkbox not supporting validation, #11271
+  - Fixed single checkbox not supporting validation, #11271
 - Radio
-  - Fixed disabled Radio which can be selected by space key, #11303
+  - Fixed disabled Radio still being selected when pressing space key, #11303
 - MessageBox
   - Fixed the `el-popup-parent--hidden` class not removed when opening MessageBox in succession, #11371
