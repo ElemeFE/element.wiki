@@ -79,4 +79,4 @@
 - Radio
   - Fixed disabled Radio which can be selected by space key, #11303
 - MessageBox
-  - Fixed the `el-popup-parent--hidden` class not removed when using MessageBox twice, #11371
+  - Fixed the `el-popup-parent--hidden` class not removed when opening twice MessageBox in succession, #11371
