@@ -36,6 +36,8 @@
   - 修复单个 Checkbox 不支持表单验证的问题，#11271
 - Radio
   - 修复通过空格可以选中被禁用的 Radio 的问题，#11303
+- MessageBox
+  - 修复连续打开两个 MessageBox 时 `el-popup-parent--hidden` 无法移除的问题，#11371
 ##
 
 ### New features
@@ -76,3 +78,5 @@
   - Fixed the single checkbox not supporting validation, #11271
 - Radio
   - Fixed disabled Radio which can be selected by space key, #11303
+- MessageBox
+  - Fixed the `el-popup-parent--hidden` class not removed when using MessageBox twice, #11371
