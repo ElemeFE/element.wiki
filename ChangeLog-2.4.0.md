@@ -21,7 +21,7 @@
 - Tooltip
   - 修复内容为空时箭头错位的问题，#11335
 - Autocomplete
-  - 修复输入建议不正确的问题，#11323
+  - 修复在快速删除搜索内容后输入建议不正确的问题，#11323
 ##
 
 ### New features
@@ -46,4 +46,4 @@
 - Tooltip
   - Fixed arrow not positioned correctly when content is empty, #11335
 - Autocomplete
-  - Fixed incorrect input suggestions, #11323
+  - Fixed incorrect input suggestions after deleting search content quickly, #11323
