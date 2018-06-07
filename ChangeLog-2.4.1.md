@@ -19,9 +19,9 @@
 - Fixed disabled radio showing box-shadow when clicked, #11462
 - Added `iconClass` attribute for MessageBox, #11499
 - Added `stretch` attribute for Tabs, #11476
-- Fixed rendering order issue of TabPane when Tabs is bound `lazy` attribute, #11461
-- Fixed not retaining current highlight row when expanding row, #11464
-- Fixed focusing state when `before-leave` return a resolved promise, #11386
-- Fixed Popover's creating popper in disabled mode, #11426
+- Fixed rendering order issue of TabPane when Tabs is `lazy`, #11461
+- Fixed Table not retaining current highlight row when expanded, #11464
+- Fixed focusing state when `before-leave` returns a resolved promise, #11386
+- Fixed disabled Popover still creating poppers, #11426
 - Fixed Tree's endless loop when a new node is added in lazy mode, #11430 (by @wangjingf)
 - Added `closed` event for Dialog, #11490
