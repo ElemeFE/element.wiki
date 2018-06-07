@@ -7,6 +7,9 @@
 - 修复 Tabs 开启 `lazy` 时渲染顺序异常的问题，#11461
 - 修复 Table 展开行时无法保留选中行样式的问题，#11464
 - 修复 Tabs 调用 `before-leave` 并返回 Promise 的时候，Tabs 会存在 focus 状态的问题，#11386
+- 修复 Popover 禁用状态下创建弹出框的问题，#11426
+- 修复 Tree 在懒加载状态下添加新节点造成无限循环的问题，#11430 （by @wangjingf）
+- 新增 Dialog 的 `closed` 事件，#11490
 
 ##
 
@@ -14,8 +17,11 @@
 - Fixed Select's dropdown arrow style in FireFox when nested in Form, #11427
 - Fixed clear icon of Select still showing when the initial value is `null`, #11460
 - Fixed disabled radio showing box-shadow when clicked, #11462
-- Added 'iconClass` attribute for MessageBox, #11499
+- Added `iconClass` attribute for MessageBox, #11499
 - Added `stretch` attribute for Tabs, #11476
 - Fixed rendering order issue of TabPane when Tabs is bound `lazy` attribute, #11461
 - Fixed not retaining current highlight row when expanding row, #11464
 - Fixed focusing state when `before-leave` return a resolved promise, #11386
+- Fixed Popover's creating popper in disabled mode, #11426
+- Fixed Tree's endless loop when a new node is added in lazy mode, #11430 (by @wangjingf)
+- Added `closed` event for Dialog, #11490
