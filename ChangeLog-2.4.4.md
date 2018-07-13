@@ -20,4 +20,4 @@
 - Fixed the position of oversized `empty-text` in Table, #11965
 - Fixed Table row not be unhighlighted when `current-row-key` is assigned to `null`, #11866
 - Fixed showing filter dropdown when `filters` is an empty array, #11864
-- Fixed Radio's label not stop event propagation, #11912
+- Fixed Radio's label does not stop event propagation, #11912
