@@ -16,3 +16,24 @@
 - 修复 Form 在嵌套时 label 显示不正确的问题，#12748
 - 新增 Input 的 autocomplete 属性，废弃 auto-complete 属性，#12514 @axetroy
 - 新增 Form 的 slot-scope 展示表单校验信息，#12715 @YamenSharaf
+
+##
+
+- Fixed DatePicker not triggerring form validation, #12328 #12348 
+- Fixed DatePicker throwing errors in multiple mode, #12347 
+- Fixed incorrect position of DatePicker spinner, #12415 @rang-ali
+- Fixed automatic filling of DatePicker input box, #12521 @abdallanayer
+- Fixed Input not highlighted in Cascader, #12341
+- Fixed wrong order of Tabpane, #12346 
+- Fixed incorrect position of ColorPicker cursor, #12376 @cnwhy
+- Adjust the style of Submenu, # 2457
+- Fixed not highlighted after Submenu is selected, #12479
+- Fixed incorrect values selected by Cascader, #12508 @huangjinqiang 
+- Fixed incorrect value of Pagination input box, #12525 
+- Adjust order that Pagination triggers events, #12530
+- Fixed Table Filter not displayed, #12539
+- Fixed Tree unable to delete nodes, #12684
+- Fixed height of Select Input changing in single mode , #12719
+- Fixed style of label in nested Form, #12748
+- Added `autocomplete` attribute for Input, deprecated `auto-complete`, #12514 @axetroy
+- Added slots-scope for Form to display validation information, #12715 @YamenSharaf
