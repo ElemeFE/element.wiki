@@ -26,11 +26,11 @@
 - Fixed Input not highlighted in Cascader, #12341
 - Fixed wrong order of Tabpane, #12346 
 - Fixed incorrect position of ColorPicker cursor, #12376 (by @cnwhy)
-- Adjust the style of Submenu, # 2457
+- Fixed the style of Submenu, #2457
 - Fixed not highlighted after Submenu is selected, #12479
 - Fixed incorrect values selected by Cascader, #12508 (by @huangjinqiang)
 - Fixed incorrect value of Pagination input box, #12525 
-- Adjust order that Pagination triggers events, #12530
+- Fixed order that Pagination triggers events, #12530
 - Fixed Table Filter not displayed, #12539
 - Fixed Tree unable to delete nodes, #12684
 - Fixed height of Select Input changing in single mode, #12719
